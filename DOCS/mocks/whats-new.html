@@ -11,7 +11,7 @@
   .badge { width: 44px; height: 44px; flex: none; display: grid; place-items: center; border-radius: 12px; background: var(--accent-soft); color: var(--accent); }
   .badge .ic { width: 22px; height: 22px; }
   .dlg h1 { margin: 0; font-size: 18px; font-weight: 600; }
-  .picker { display: flex; align-items: center; gap: 8px; margin-left: auto; }
+  .picker { display: flex; align-items: center; gap: 8px; padding: 0 22px 12px; position: relative; }
   .notes-card { margin: 0 22px; height: 250px; overflow: auto; font-size: 14px; line-height: 1.55; }
   .notes-card h3 { margin: 12px 0 6px; font-size: 13px; }
   .notes-card p { margin: 0; }
@@ -37,10 +37,10 @@
       <div class="badge"><svg class="ic"><use href="#i-pen"/></svg></div>
       <div class="stack" style="gap: 2px">
         <h1>What's new in Paraphrase 0.2.0</h1>
-        <span class="small muted">4 November 2026</span>
+        <span class="small muted">Highlights of this release.</span>
       </div>
-      <div class="picker"><span class="small muted">Version</span><button class="btn">0.2.0 (latest)<svg class="ic s muted"><use href="#i-down"/></svg></button></div>
     </div>
+    <div class="picker"><span class="small muted">Version</span><button class="btn">0.2.0 (latest) · 4 November 2026<svg class="ic s muted"><use href="#i-down"/></svg></button></div>
     <div class="card notes-card" aria-label="Release notes">
       <p>Make AI-sounding text read like you wrote it, and lay notes out as Markdown.</p>
       <h3>Added</h3>
@@ -60,9 +60,9 @@
     </div>
   </div>
   <span class="pin" style="left: calc(50% - 312px); top: 100px">1</span>
-  <span class="pin" style="left: calc(50% + 292px); top: 100px">2</span>
-  <span class="pin" style="left: calc(50% - 312px); top: 200px">3</span>
-  <span class="pin" style="left: calc(50% - 312px); top: 465px">4</span>
+  <span class="pin" style="left: calc(50% - 312px); top: 170px">2</span>
+  <span class="pin" style="left: calc(50% - 312px); top: 240px">3</span>
+  <span class="pin" style="left: calc(50% - 312px); top: 485px">4</span>
 </div>
 
 <p class="state cap">b. An older version picked: its own notes</p>
@@ -77,13 +77,13 @@
       <div class="badge"><svg class="ic"><use href="#i-pen"/></svg></div>
       <div class="stack" style="gap: 2px">
         <h1>What's new in Paraphrase 0.1.0</h1>
-        <span class="small muted">29 October 2026</span>
+        <span class="small muted">Highlights of this release.</span>
       </div>
-      <div class="picker" style="position: relative"><span class="small muted">Version</span><button class="btn">0.1.0<svg class="ic s muted"><use href="#i-down"/></svg></button>
-        <div class="list" role="listbox" aria-label="Version" style="right: 0; top: 40px">
-          <div class="it">0.2.0 (latest)</div>
-          <div class="it sel">0.1.0</div>
-        </div>
+    </div>
+    <div class="picker"><span class="small muted">Version</span><button class="btn">0.1.0 · 29 October 2026<svg class="ic s muted"><use href="#i-down"/></svg></button>
+      <div class="list" role="listbox" aria-label="Version" style="left: 79px; top: 40px">
+        <div class="it">0.2.0 (latest) · 4 November 2026</div>
+        <div class="it sel">0.1.0 · 29 October 2026</div>
       </div>
     </div>
     <div class="card notes-card" aria-label="Release notes">
@@ -102,10 +102,10 @@
       <button class="btn primary">Got it</button>
     </div>
   </div>
-  <span class="pin" style="left: calc(50% + 292px); top: 100px">5</span>
+  <span class="pin" style="left: calc(50% - 312px); top: 170px">5</span>
 </div>
 
-<p class="state cap">c. Settings, About: open it any time</p>
+<p class="state cap">c. Settings, About: What's new, product page, source code, donate</p>
 <div class="window" style="margin-top: 8px">
   <div class="titlebar"><div class="lights"><i></i><i></i><i></i></div><div class="title">Paraphrase settings</div><div class="wc"><span>−</span><span>□</span><span>✕</span></div></div>
   <div class="settings">
@@ -117,19 +117,27 @@
       <h1>About Paraphrase</h1>
       <p class="muted" style="margin-top: -6px">Version 0.2.0 · <a href="#">What's new</a></p>
       <p style="max-width: 640px">A private writing assistant: proofread, change tone and reply, with a language model that runs on this computer.</p>
+      <p>Designed and developed by Keshav Bhatt, <a href="#">ktechpit.com</a></p>
+      <div class="row wrap" style="gap: 8px">
+        <button class="btn">Product page</button>
+        <button class="btn">Source code</button>
+        <button class="btn">Donate</button>
+      </div>
       <h2>Built with</h2>
       <p class="muted">llama.cpp (MIT), yaml-cpp (MIT), Qt (LGPL-3.0), Lucide icons (ISC).</p>
     </main>
   </div>
-  <span class="pin" style="left: 204px; top: 96px">6</span>
+  <span class="pin" style="left: 176px; top: 240px">6</span>
+  <span class="pin" style="left: 176px; top: 98px">7</span>
 </div>
 
 <section class="notes"><h2>Notes</h2><ol>
   <li><b>Once per version, after an update.</b> The first time the main window opens on a version the user has not seen, this shows over it. It never shows over the popup or at login in the tray: started by the shortcut or by autostart, it waits until the user opens the window. A new install gets the setup window instead, and that version's notes count as seen. Marked seen when shown, so a crash cannot bring it back again and again.</li>
-  <li><b>Version</b> picks which release's notes to read, newest first, the running one marked "(latest)" when it is the newest. It opens on the running version (Omnidict's What's new does the same).</li>
+  <li><b>Version</b>, on its own row under the title, picks which release's notes to read: each version with its release date, newest first, the newest marked "(latest)". It opens on the running version (Omnidict's What's new does the same).</li>
   <li><b>The notes are that version's section of CHANGELOG.md</b>, built into the app and shown as formatted text: the summary line, then Added, Changed, Fixed. Long notes scroll inside the card; the dialog keeps its size whichever version is shown.</li>
   <li><b>Full changelog</b> opens CHANGELOG.md on GitHub in the browser. <b>Got it</b> (Enter or Esc) closes it.</li>
-  <li><b>An older version</b> swaps in its own notes and date; the title follows ("What's new in Paraphrase 0.1.0"). Every version in CHANGELOG.md is listed, so all the notes are readable offline.</li>
+  <li><b>An older version</b> swaps in its own notes; the title follows ("What's new in Paraphrase 0.1.0"). Every version in CHANGELOG.md is listed, so all the notes are readable offline.</li>
+  <li><b>Links in About</b>, as Omnidict's About has them: "Designed and developed by Keshav Bhatt, ktechpit.com", then three buttons that open the browser: <b>Product page</b> (ktechpit.com/USS/public/product.php?slug=paraphrase), <b>Source code</b> (github.com/keshavbhatt/paraphrase) and <b>Donate</b> (the PayPal link Omnidict and the metainfo use).</li>
   <li><b>About</b> shows "Version 0.2.0 · What's new", as Omnidict's About does; the link opens this dialog on the running version, at any time. A test fails when the project version has no section in CHANGELOG.md, so a release cannot ship without notes.</li>
 </ol></section>
 </body></html>
