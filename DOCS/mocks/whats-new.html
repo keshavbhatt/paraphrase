@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Paraphrase mock: What's new</title><link rel="stylesheet" href="mock.css"><script src="mock.js"></script>
+<style>
+  .stage { position: relative; padding: 24px 16px 40px; }
+  /* The main window behind, dimmed while the dialog is up. */
+  .behind { opacity: .45; pointer-events: none; }
+  .behind .body { height: 520px; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; padding: 18px; }
+  .behind .pane { background: var(--panel); border: 1px solid var(--border); border-radius: var(--r-card); }
+  .dlg { position: absolute; left: 50%; top: 70px; transform: translateX(-50%); width: min(600px, calc(100% - 32px)); margin: 0; }
+  .dlg .head { display: flex; gap: 14px; align-items: center; padding: 20px 22px 12px; }
+  .badge { width: 44px; height: 44px; flex: none; display: grid; place-items: center; border-radius: 12px; background: var(--accent-soft); color: var(--accent); }
+  .badge .ic { width: 22px; height: 22px; }
+  .dlg h1 { margin: 0; font-size: 18px; font-weight: 600; }
+  .notes-card { margin: 0 22px; max-height: 300px; overflow: auto; font-size: 14px; line-height: 1.55; }
+  .notes-card h3 { margin: 12px 0 6px; font-size: 13px; }
+  .notes-card p { margin: 0; }
+  .notes-card ul { margin: 0; padding-left: 20px; }
+  .notes-card li { margin: 4px 0; }
+  .dlg .foot { display: flex; gap: 8px; align-items: center; padding: 16px 22px 20px; }
+</style></head>
+<body>
+<div class="stage">
+  <div class="window behind" aria-hidden="true">
+    <div class="titlebar"><div class="lights"><i></i><i></i><i></i></div><div class="title">Paraphrase</div><div class="wc"><span>−</span><span>□</span><span>✕</span></div></div>
+    <div class="body"><div class="pane"></div><div class="pane"></div></div>
+  </div>
+
+  <div class="window dlg" role="dialog" aria-label="What's new in Paraphrase">
+    <div class="titlebar"><div class="lights"><i></i><i></i><i></i></div><div class="title">What's new in Paraphrase</div><div class="wc"><span>✕</span></div></div>
+    <div class="head">
+      <div class="badge"><svg class="ic"><use href="#i-pen"/></svg></div>
+      <div class="stack" style="gap: 2px">
+        <h1>What's new in Paraphrase 0.2.0</h1>
+        <span class="small muted">Highlights of this release, 4 November 2026</span>
+      </div>
+    </div>
+    <div class="card notes-card" aria-label="Release notes">
+      <p>Make AI-sounding text read like you wrote it, and lay notes out as Markdown.</p>
+      <h3>Added</h3>
+      <ul>
+        <li>A Natural tone in Change tone: it rewrites text the way a person would write it, without the hype, stock phrases and long dashes of AI writing, and keeps every fact. Write and Full reply can use it too.</li>
+        <li>Markdown in Format: headings, steps, lists and code marks, ready to paste into GitHub, Notion or Obsidian.</li>
+      </ul>
+      <h3>Fixed</h3>
+      <ul>
+        <li>Replies to a thank-you, a wish or good news answer what the message says to you.</li>
+      </ul>
+    </div>
+    <div class="foot">
+      <span class="grow"></span>
+      <button class="btn">Full changelog</button>
+      <button class="btn primary">Got it</button>
+    </div>
+  </div>
+
+  <span class="pin" style="left: calc(50% - 312px); top: 128px">1</span>
+  <span class="pin" style="left: calc(50% - 312px); top: 210px">2</span>
+  <span class="pin" style="left: calc(50% - 312px); top: 500px">3</span>
+</div>
+<section class="notes"><h2>Notes</h2><ol>
+  <li><b>Once per version, after an update.</b> The first time the main window opens on a version the user has not seen, this shows over it. It never shows over the popup or at login in the tray: started by the shortcut or by autostart, it waits until the user opens the window. A new install gets the setup window instead, and that version's notes count as seen. Marked seen when shown, so a crash cannot bring it back again and again.</li>
+  <li><b>The notes are the version's section of CHANGELOG.md</b>, built into the app and shown as formatted text (the summary line, then Added, Changed, Fixed). Long notes scroll inside the card; the dialog keeps its size.</li>
+  <li><b>Full changelog</b> opens CHANGELOG.md on GitHub in the browser. <b>Got it</b> (Enter or Esc) closes it. Settings, About gets a "What's new" link that opens it again at any time.</li>
+  <li><b>A test</b> fails when the project version has no section in CHANGELOG.md, so a release cannot ship without notes.</li>
+</ol></section>
+</body></html>
