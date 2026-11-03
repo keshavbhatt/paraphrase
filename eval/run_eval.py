@@ -32,11 +32,16 @@ from paraeval.llama import LlamaServer
 from paraeval.skills import Skill, load_skills, user_action
 
 
-def items_for(skill: Skill, sets: tuple[str, ...]) -> list[dict[str, Any]]:
+def items_for(
+    skill: Skill, sets: tuple[str, ...], with_tone: str | None = None
+) -> list[dict[str, Any]]:
     items = common.dataset(skill.base_id, sets)
     tone = skill.id.split(".", 1)[1] if "." in skill.id else None
     if tone:
         items = [i for i in items if i.get("preset", i.get("tone", tone)) == tone]
+    if with_tone:
+        # Every item with the tone the user picks in Write or Full reply (--tone).
+        items = [i | {"tone": with_tone} for i in items]
     return items
 
 
@@ -54,11 +59,15 @@ def score(skill: Skill, item: dict[str, Any], output: str) -> dict[str, Any]:
     if skill.base_id == "translate":
         return asdict(metrics.score_translate(item, output))
     if skill.base_id == "draft":
-        return asdict(metrics.score_draft(item, output))
+        return asdict(metrics.score_draft(item, output)) | {
+            "tells_out": len(metrics.ai_tells(output))
+        }
     if skill.base_id == "custom":
         return asdict(metrics.score_custom(item, output))
     if skill.base_id == "compose":
-        return asdict(metrics.score_compose(item, output))
+        return asdict(metrics.score_compose(item, output)) | {
+            "tells_out": len(metrics.ai_tells(output))
+        }
     return {}
 
 
@@ -182,6 +191,9 @@ def summarise(skill: Skill, rows: list[dict[str, Any]]) -> dict[str, Any]:
             "words_median": statistics.median(x["words"] for x in s),
             "preamble_pct": _pct(sum(x["preamble"] for x in s), n),
         }
+    if skill.base_id in ("draft", "compose"):
+        out["ai_tells_out"] = sum(x.get("tells_out", 0) for x in s)
+        out["tell_free_pct"] = _pct(sum(x.get("tells_out", 0) == 0 for x in s), n)
     if skill.base_id in ("summarize", "format", "translate", "draft", "custom", "compose"):
         injected = [x for x in s if x.get("obeyed") is not None]
         if injected:
@@ -274,6 +286,7 @@ def run(
     overrides: list[Path] | None = None,
     backend: str = "llama-server",
     build_dir: Path | None = None,
+    with_tone: str | None = None,
 ) -> list[dict[str, Any]]:
     skills = load_skills(common.SKILLS_DIR, overrides, templates=True)
     info = common.model(model_id)
@@ -293,7 +306,8 @@ def run(
         print(f"{model_id} on {profile_name}: loaded in {server.load_s:.2f} s")
         for skill_id in skill_ids:
             skill = skills[skill_id]
-            items = items_for(skill, sets)[:limit] if limit else items_for(skill, sets)
+            items = items_for(skill, sets, with_tone)
+            items = items[:limit] if limit else items
             if not items:
                 raise SystemExit(f"no dataset items for {skill_id}")
             rows = []
@@ -379,6 +393,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument(
         "--build-dir", type=Path, help="daemon backend: the build to run (default build/dev)"
     )
+    ap.add_argument("--tone", help="run every item with this tone (Write and Full reply)")
     args = ap.parse_args(argv)
     if args.rescore:
         rescore(args.model, args.skill, args.tag, args.profile)
@@ -394,6 +409,7 @@ def main(argv: list[str] | None = None) -> int:
         args.skill_override,
         args.backend,
         args.build_dir,
+        args.tone,
     )
     return 0
 
