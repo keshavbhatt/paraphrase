@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Paraphrase mock: Markdown format</title><link rel="stylesheet" href="mock.css"><script src="mock.js"></script>
+<style>
+  /* The Format menu as menus.html draws it. */
+  .menu { position: absolute; background: var(--elevated); border: 1px solid var(--border); border-radius: 8px; padding: 4px; box-shadow: var(--shadow); min-width: 220px; }
+  .menu .it { display: flex; align-items: center; gap: 10px; min-height: 32px; padding: 0 14px 0 10px; border-radius: 6px; color: var(--text); white-space: nowrap; }
+  .menu .it.sel { background: var(--hover); }
+  .menu .it > .ic { width: 16px; height: 16px; color: var(--muted); }
+  .menu .it.sel > .ic { color: var(--accent); }
+  .note { padding: 16px 22px; font: 14px/1.55 sans-serif; }
+  .result.md { white-space: pre-wrap; font-size: 14px; line-height: 1.55; }
+</style></head>
+<body>
+<div class="desk" style="min-height: 860px">
+  <div class="other" style="left: 40px; top: 30px; width: 700px; height: 640px">
+    <div class="bar" style="background: #FFFFFF">laptop-setup.txt - Kate</div>
+    <div class="note"><mark>setup for the new laptops. first install homebrew, then run brew install git node. clone the repo from https://github.com/acme/web and run npm install. config: copy .env.example to .env and set API_KEY. known issues: node 22 breaks the build, use node 20. ask Priya if stuck</mark></div>
+  </div>
+
+  <div class="popup" style="left: 420px; top: 60px">
+    <div class="phead">
+      <a class="btn flat" href="popup-actions.html"><svg class="ic s"><use href="#i-left"/></svg>Actions</a>
+      <b style="font-size: 14px">Format</b>
+      <span class="grow"></span>
+      <span class="private"><svg class="ic s"><use href="#i-lock"/></svg>On this device</span>
+      <button class="btn flat icon" aria-label="Close (Esc)"><svg class="ic s"><use href="#i-x"/></svg></button>
+    </div>
+    <div class="pbody">
+      <div class="row wrap" role="group" aria-label="Format">
+        <button class="tone">Bullets</button>
+        <button class="tone">Table</button>
+        <button class="tone">Email</button>
+        <button class="tone on" aria-pressed="true">Markdown</button>
+      </div>
+      <div class="stack" style="gap: 6px">
+        <span class="cap">Your text</span>
+        <div class="source" style="font-size: 14px; max-height: 96px; overflow: auto">setup for the new laptops. first install homebrew, then run brew install git node. clone the repo from https://github.com/acme/web and run npm install. config: copy .env.example to .env and set API_KEY. known issues: node 22 breaks the build, use node 20. ask Priya if stuck</div>
+      </div>
+      <div class="stack" style="gap: 6px">
+        <span class="cap">Markdown</span>
+        <div class="result md" aria-live="polite">## Setup for the new laptops
+
+1. Install Homebrew.
+2. Run `brew install git node`.
+3. Clone the repo from https://github.com/acme/web and run `npm install`.
+
+## Config
+
+Copy `.env.example` to `.env` and set `API_KEY`.
+
+## Known issues
+
+- Node 22 breaks the build: use Node 20.
+
+Ask Priya if stuck.</div>
+      </div>
+      <div class="row wrap small">
+        <span class="row" style="gap: 5px; color: var(--success)"><svg class="ic s"><use href="#i-check"/></svg>Kept: https://github.com/acme/web, API_KEY, 22, 20</span>
+        <span class="muted">·</span><span>English</span>
+      </div>
+    </div>
+    <div class="pfoot">
+      <button class="btn big primary">Replace</button>
+      <button class="btn big"><svg class="ic s"><use href="#i-copy"/></svg>Copy</button>
+      <span class="grow"></span>
+      <span class="small muted" style="text-align: right; line-height: 1.35">Written by<br>Gemma 4 E2B</span>
+    </div>
+  </div>
+
+  <!-- The Format menu in the main window, Markdown last with a heading icon. -->
+  <div class="menu" role="menu" aria-label="Format" style="left: 900px; top: 60px">
+    <div class="it"><svg class="ic"><use href="#i-list"/></svg>Bullets</div>
+    <div class="it"><svg class="ic"><use href="#i-table"/></svg>Table</div>
+    <div class="it"><svg class="ic"><use href="#i-mail"/></svg>Email</div>
+    <div class="it sel"><svg class="ic"><use href="#i-heading"/></svg>Markdown</div>
+  </div>
+
+  <span class="pin" style="left: 410px; top: 108px">1</span>
+  <span class="pin" style="left: 410px; top: 330px">2</span>
+  <span class="pin" style="left: 410px; top: 700px">3</span>
+  <span class="pin" style="left: 890px; top: 50px">4</span>
+</div>
+<section class="notes"><h2>Notes</h2><ol>
+  <li><b>Markdown</b> is a new choice in Format, after Bullets, Table and Email. It lays the text out as Markdown, ready to paste where Markdown works (GitHub, GitLab, Notion, Obsidian, chat apps): a <code>##</code> heading for each part the text itself names ("config:", "known issues:"), numbered steps for a sequence, <code>- </code> bullets for a list, <code>`code`</code> for commands, file names and keys, and a table where the text gives the same details for several items. It never invents a heading, a link or a fact, and keeps every URL and number as written.</li>
+  <li><b>The result is shown as text</b>, with the marks visible, as Table shows its Markdown table today: what you see is what Replace and Copy put back. The app does not render it.</li>
+  <li><b>Kept</b> lists the facts checked as for every format. Replace and Copy as for every result. It runs on the fast model, like the other formats.</li>
+  <li><b>The icon</b> is a heading mark (Lucide heading), in the Format menu, next to the list, table and envelope of the other formats.</li>
+</ol></section>
+</body></html>
