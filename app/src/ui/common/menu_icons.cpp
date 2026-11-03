@@ -81,6 +81,8 @@ QString actionIcon(const QString& skillId)
 QString presetIcon(const QString& preset)
 {
     static const QHash<QString, QString> kIcons = {
+        // Tone
+        {u"natural"_s, u"user-round"_s},
         {u"professional"_s, u"briefcase"_s},
         {u"casual"_s, u"coffee"_s},
         {u"polite"_s, u"hand-heart"_s},
@@ -90,6 +92,7 @@ QString presetIcon(const QString& preset)
         {u"elaborate"_s, u"enlarge"_s},
         {u"social"_s, u"megaphone"_s},
         {u"emojify"_s, u"smile-plus"_s},
+        // Format
         {u"bullets"_s, u"list"_s},
         {u"table"_s, u"table"_s},
         {u"email"_s, u"mail"_s},

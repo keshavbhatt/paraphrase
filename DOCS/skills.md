@@ -111,7 +111,7 @@ is checked against the skill's output schema.
 |---|---|---|---|
 | `proofread` | fast | full corrected text, word diff in the client | greedy decoding |
 | `reply` | fast | JSON `{"replies": [3 strings]}` via `grammars/reply3.gbnf` | one sequence writes all three so they differ |
-| `rewrite.<tone>` | quality | text | presets: professional, casual, polite, friendly, confident, concise, elaborate, social, emojify |
+| `rewrite.<tone>` | quality | text | presets: natural, professional, casual, polite, friendly, confident, concise, elaborate, social, emojify. Natural (revision 12) leaves out the habits of AI writing; its list comes from Wikipedia's [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) and [blader/humanizer](https://github.com/blader/humanizer) (MIT), in a short prompt of our own. Write and Full reply list the same tones, so `tone: natural` reaches them too |
 | `summarize` | quality | text: one to three sentences, or up to five bullets | one call; input up to 3,000 tokens. Longer input is refused with `too-long`: chunking and merging (PLAN 3) is not built yet |
 | `format.<preset>` | fast | text | presets: bullets, table (Markdown), email; the content stays in the writer's words |
 | `translate` | quality | text | needs `target_lang`: the daemon accepts a request without it, but the language check then expects the input's language, so clients always send it; takes no `tone` |

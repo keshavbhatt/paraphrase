@@ -354,14 +354,14 @@ void PopupController::keepInHistory(bool sameRun, const QString& result)
 
 QString PopupController::summaryLine(const SkillInfo& skill, const QString& output, bool otherLanguage) const
 {
-    // The tone, the facts kept, and for Concise and Elaborate how the length moved; a language
+    // The tone, the facts kept, and for Concise, Elaborate and Natural how the length moved; a language
     // the user chose is the pill's, and a slip of language shows as a warning instead.
     QStringList parts{SkillCatalog::presetTitle(skill)};
     if (const QString facts = factsLine(checkFacts(m_text.text, output, !otherLanguage)); !facts.isEmpty()) {
         parts.append(facts);
     }
     const QString preset = skill.id.section(u'.', 1);
-    if (preset == u"concise"_s || preset == u"elaborate"_s) {
+    if (preset == u"concise"_s || preset == u"elaborate"_s || preset == u"natural"_s) {
         static const QRegularExpression kSpace(u"\\s+"_s);
         parts.append(tr("%1 to %2 words")
                          .arg(m_text.text.split(kSpace, Qt::SkipEmptyParts).size())

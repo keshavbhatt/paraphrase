@@ -14,6 +14,19 @@ Newest first. One entry per working session.
 | M5 Release | todo |
 | M6 IME + Windows | todo |
 
+## 2026-11-03 - The Natural tone
+
+- Owner asked whether blader/humanizer (an agent skill that removes signs of AI writing) could
+  be a feature. Its 5,200-word prompt is too long and too many-step for the local models, so
+  Paraphrase gets a Natural tone instead: a short prompt of our own with the strongest habits
+  from Wikipedia's "Signs of AI writing" and humanizer (MIT), credited in DOCS/skills.md.
+- Mock `DOCS/mocks/tone-natural.html` approved by the owner (2026-11-03): Natural first in the
+  tone buttons and the Tone menu, a person icon, the length in what changed.
+- Eval (DOCS/models.md, rewrite 12): 52 new items, a counter for AI-writing habits, judge codes
+  `sounds_ai` and `voice_lost`; four prompt versions on E4B and E2B, the last two judged blind.
+  Write and Full reply list the same tones, so Natural reaches them too, and judged better there
+  than the default tones. No latency regression.
+
 ## 2026-10-28 - Replies to everyday messages: who did what
 
 - A thank-you for a gift passed on by a friend (rp-en-129, dr-en-130) got a Full reply that

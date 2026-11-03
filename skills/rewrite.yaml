@@ -1,6 +1,6 @@
 id: rewrite
 version: 5
-revision: 11
+revision: 12
 title: Change tone
 tier: quality
 max_input_tokens: 1500
@@ -10,6 +10,7 @@ speculative: draft
 sampling: { temperature: 0.6, top_p: 0.9, top_k: 40, repeat_penalty: 1.05, seed: null }
 output: { type: text, language: same }
 presets:
+  natural: { title: Natural, tone: "natural: the way a person would write it, plain and specific. Leave out the habits of AI writing: hype and cheering (\"Exciting news!\", \"We can't wait\"), \"not just X, it's Y\", big words such as pivotal, seamless, testament, robust, vibrant or elevate, long dashes (\u2014) between clauses (use a comma, a colon or a full stop), lists of three for rhythm, and dramatic one-line endings. Cut a sentence that only praises or repeats; keep the writer's own warmth, and text that already reads like this stays almost as it is. Words in quotation marks and names stay as written. For example, \"Exciting news! Our seamless new app is a pivotal step in our commitment to you.\" becomes \"Our new app is out.\"" }
   professional: { title: Professional, tone: "professional: clear, courteous and businesslike, no slang" }
   casual: { title: Casual, tone: "casual: relaxed and conversational, like talking to a friend" }
   polite: { title: Polite, tone: "polite: respectful and considerate, courteous where it fits naturally (never a please or thank you tacked on at the end); decisions, deadlines and warnings stay just as firm. For example, \"We are not changing the venue.\" becomes \"I'm sorry, but we won't be changing the venue.\"" }
