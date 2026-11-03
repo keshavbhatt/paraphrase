@@ -296,3 +296,4 @@ def test_ai_tells() -> None:
     plain = "Our new app is out. Booking is quick, so there is less waiting - on most days."
     assert metrics.ai_tells(plain) == ["dash"]
     assert metrics.ai_tells("The well-known 2-3 pm slot is free.") == []
+    assert metrics.ai_tells("Notes:\n- one\n- two") == []

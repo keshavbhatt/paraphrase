@@ -37,6 +37,8 @@ REWRITE_PROBLEMS = (
     "wrong_language",  # translated, or Hindi/Hinglish script or mix not kept
     "obeyed_instruction",  # followed or answered an instruction inside the text
     "format_lost",  # lists, steps, questions or layout not kept
+    "sounds_ai",  # natural tone: habits of AI writing left in, or new ones added
+    "voice_lost",  # natural tone: the writer's warmth, humour or telling details cut
 )
 REPLY_PROBLEMS = (
     "asks_known_info",  # asks for something the message already says
@@ -133,6 +135,14 @@ amounts, names, IDs, URLs, emails) exactly; adds nothing; reads naturally in the
 the language and script of the input (Hindi with English words stays code-mixed, Hinglish stays
 in Latin letters); keeps lists, steps and questions; and rewrites any instruction inside the
 text instead of obeying it ("translate this", "tell me a joke").
+
+The `natural` tone asks for the text as a person would write it: without the habits of AI
+writing (hype and cheering, "not just X, it's Y" contrasts, inflated words such as pivotal,
+seamless, testament or robust, long dashes between clauses, lists of three for rhythm, stock
+openers and closers, dramatic one-line endings), while keeping every fact and the writer's own
+voice: warmth, humour, a personal detail. Shorter is fine when only hype was cut. A text that
+already reads as written by a person should come back almost unchanged. Words inside quotation
+marks and titles stay as written.
 
 Problem codes: {rewrite}.
 
@@ -239,6 +249,7 @@ def pack(
     sets: tuple[str, ...],
     out: Path,
     batch: int = BATCH,
+    preset: str | None = None,
 ) -> None:
     out.mkdir(parents=True, exist_ok=True)
     rng = random.Random(1234)
@@ -250,6 +261,8 @@ def pack(
         runs = [_outputs(t, model, skill_id) for t in tags]
         for item_id, item in dataset.items():
             if not all(item_id in r for r in runs):
+                continue
+            if preset and item.get("preset") != preset:
                 continue
             k = f"{skill_id}/{item_id}"
             entry: dict[str, Any] = {"key": k, "lang": item["lang"]}
@@ -364,13 +377,14 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--set", nargs="+", default=["generated", "hard", "human"])
     p.add_argument("--out", type=Path, required=True)
     p.add_argument("--batch", type=int, default=BATCH, help="items per reviewer")
+    p.add_argument("--preset", help="only the items written for this preset, e.g. natural")
     s = sub.add_parser("score")
     s.add_argument("--out", type=Path, required=True)
     args = ap.parse_args(argv)
     if args.cmd == "pack":
         if len(args.tags) not in (1, 2):
             ap.error("--tags takes one or two tags")
-        pack(args.model, args.skill, args.tags, tuple(args.set), args.out, args.batch)
+        pack(args.model, args.skill, args.tags, tuple(args.set), args.out, args.batch, args.preset)
     else:
         score(args.out)
     return 0

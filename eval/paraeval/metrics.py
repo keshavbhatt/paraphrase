@@ -323,7 +323,7 @@ def _any(*words: str) -> str:
 
 
 AI_TELLS: dict[str, str] = {
-    "dash": r"[\u2013\u2014]|\s--?\s",
+    "dash": r"[\u2013\u2014]|(?<=\S)[ \t]--?[ \t]",  # not a "- " list bullet
     "not_just": r"\bnot (just|only|merely|simply)\b[^.!?\n]{0,60}?[,;:]\s*"
     r"(it'?s|but|it is|we'?re|this is)\b",
     "cheer": _any(
