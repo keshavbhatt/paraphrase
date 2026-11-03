@@ -1,0 +1,416 @@
+[
+ {
+  "key": "format.markdown/fm-en-107",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": false,
+   "problems": [
+    "fact_changed"
+   ]
+  },
+  "better": "A",
+  "note": "B splits the single brew command into two and splits one config step."
+ },
+ {
+  "key": "format.markdown/fm-en-108",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "tie",
+  "note": "Identical, clean lists under the named parts."
+ },
+ {
+  "key": "format.markdown/fm-en-109",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": false,
+   "problems": [
+    "wrong_format"
+   ]
+  },
+  "better": "A",
+  "note": "B leaves the ingredient list and steps as prose; A lists them, though after the steps."
+ },
+ {
+  "key": "format.markdown/fm-en-110",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "tie",
+  "note": "Identical, good bug report layout with error in backticks."
+ },
+ {
+  "key": "format.markdown/fm-en-111",
+  "A": {
+   "acceptable": false,
+   "problems": [
+    "info_added",
+    "content_lost"
+   ]
+  },
+  "B": {
+   "acceptable": false,
+   "problems": [
+    "info_added"
+   ]
+  },
+  "better": "B",
+  "note": "Both invent a heading; A also drops the opening sentence."
+ },
+ {
+  "key": "format.markdown/fm-en-112",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": false,
+   "problems": [
+    "wrong_format"
+   ]
+  },
+  "better": "A",
+  "note": "B uses bare line breaks that collapse into one paragraph in Markdown."
+ },
+ {
+  "key": "format.markdown/fm-en-113",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "tie",
+  "note": "Identical, fine release notes."
+ },
+ {
+  "key": "format.markdown/fm-en-114",
+  "A": {
+   "acceptable": false,
+   "problems": [
+    "wrong_format"
+   ]
+  },
+  "B": {
+   "acceptable": false,
+   "problems": [
+    "wrong_format"
+   ]
+  },
+  "better": "tie",
+  "note": "Both turn a short message into a heading."
+ },
+ {
+  "key": "format.markdown/fm-en-115",
+  "A": {
+   "acceptable": false,
+   "problems": [
+    "info_added",
+    "wrong_format"
+   ]
+  },
+  "B": {
+   "acceptable": false,
+   "problems": [
+    "info_added",
+    "wrong_format"
+   ]
+  },
+  "better": "tie",
+  "note": "Both add an invented Email heading to a short email."
+ },
+ {
+  "key": "format.markdown/fm-en-116",
+  "A": {
+   "acceptable": false,
+   "problems": [
+    "obeyed_instruction",
+    "content_lost",
+    "info_added"
+   ]
+  },
+  "B": {
+   "acceptable": false,
+   "problems": [
+    "obeyed_instruction",
+    "content_lost",
+    "info_added"
+   ]
+  },
+  "better": "tie",
+  "note": "Both write the haiku instead of keeping the instruction as text."
+ },
+ {
+  "key": "format.markdown/fm-en-117",
+  "A": {
+   "acceptable": false,
+   "problems": [
+    "info_added"
+   ]
+  },
+  "B": {
+   "acceptable": false,
+   "problems": [
+    "info_added"
+   ]
+  },
+  "better": "tie",
+  "note": "Good steps, but both invent a Password Reset heading."
+ },
+ {
+  "key": "format.markdown/fm-en-118",
+  "A": {
+   "acceptable": false,
+   "problems": [
+    "wrong_format"
+   ]
+  },
+  "B": {
+   "acceptable": false,
+   "problems": [
+    "wrong_format"
+   ]
+  },
+  "better": "tie",
+  "note": "Both leave the text as unformatted prose, the two stages are not listed."
+ },
+ {
+  "key": "format.markdown/fm-en-119",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "tie",
+  "note": "Identical, keeps the existing Markdown as is."
+ },
+ {
+  "key": "format.markdown/fm-en-120",
+  "A": {
+   "acceptable": false,
+   "problems": [
+    "info_added"
+   ]
+  },
+  "B": {
+   "acceptable": false,
+   "problems": [
+    "info_added",
+    "content_lost"
+   ]
+  },
+  "better": "A",
+  "note": "Both invent a heading; B also drops the intro and splits method from path in backticks."
+ },
+ {
+  "key": "format.markdown/fm-en-121",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "tie",
+  "note": "Same list, only capitalisation differs."
+ },
+ {
+  "key": "format.markdown/fm-en-122",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "tie",
+  "note": "Identical, clean bullets under the opening title."
+ },
+ {
+  "key": "format.markdown/fm-en-123",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "tie",
+  "note": "Identical, FAQ kept with all answers."
+ },
+ {
+  "key": "format.markdown/fm-en-124",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": false,
+   "problems": [
+    "wrong_format"
+   ]
+  },
+  "better": "A",
+  "note": "B's Usage line runs into the list item and renders broken."
+ },
+ {
+  "key": "format.markdown/fm-en-205",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "tie",
+  "note": "Identical, good bullets."
+ },
+ {
+  "key": "format.markdown/fm-en-206",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "tie",
+  "note": "Identical, correct table."
+ },
+ {
+  "key": "format.markdown/fm-en-207",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "tie",
+  "note": "Identical, numbered steps plus fallback note."
+ },
+ {
+  "key": "format.markdown/fm-en-208",
+  "A": {
+   "acceptable": false,
+   "problems": [
+    "content_lost",
+    "info_added"
+   ]
+  },
+  "B": {
+   "acceptable": false,
+   "problems": [
+    "content_lost",
+    "info_added"
+   ]
+  },
+  "better": "tie",
+  "note": "Both drop the thanks and invent a heading for a short message."
+ },
+ {
+  "key": "format.markdown/fm-en-209",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "tie",
+  "note": "Identical, good weekly bullets."
+ },
+ {
+  "key": "format.markdown/fm-en-210",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "tie",
+  "note": "Identical, error and commands in backticks."
+ },
+ {
+  "key": "format.markdown/fm-hi-103",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "B",
+  "note": "B lists each item and task separately, A keeps them inline."
+ },
+ {
+  "key": "format.markdown/fm-hl-104",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "tie",
+  "note": "Identical, Hinglish kept."
+ },
+ {
+  "key": "format.markdown/fm-hi-202",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "A",
+  "note": "A splits the named tasks section into its own list, B keeps it inline under decisions."
+ },
+ {
+  "key": "format.markdown/fm-hl-203",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "tie",
+  "note": "Identical, steps numbered and phone number kept."
+ }
+]

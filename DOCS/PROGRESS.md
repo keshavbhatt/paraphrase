@@ -14,6 +14,21 @@ Newest first. One entry per working session.
 | M5 Release | todo |
 | M6 IME + Windows | todo |
 
+## 2026-11-04 - What's new, About links, Markdown format
+
+- Mocks approved by the owner (2026-11-04): `whats-new.html` (once per version after an update,
+  a Version picker on its own row with each release's date, About's "Version · What's new" and
+  Product page, Source code, Donate, More apps, as in Omnidict) and `format-markdown.html`.
+- What's new: `ui/core/changelog` parses CHANGELOG.md (built into the app); `WhatsNewDialog`
+  shows a release's notes; AppFlow opens it once when the main window first shows on a version
+  not seen yet. A new install marks its version seen at setup; users of 0.1.0, which had no
+  What's new, get the next version's notes since a model is installed. `tst_changelog` checks
+  the parser, the rule and that the project version has notes.
+- Fixed on the way: About listed "No model is installed yet." under the installed models after
+  a reload while the page was open (a layout counts lines it has not shown yet as empty).
+- The Qt SDK snap refreshed (51 to 57) and left objects built against both: tst_popup crashed
+  in QList until a clean build (`make clean && make build`).
+
 ## 2026-11-03 - The Natural tone
 
 - Owner asked whether blader/humanizer (an agent skill that removes signs of AI writing) could

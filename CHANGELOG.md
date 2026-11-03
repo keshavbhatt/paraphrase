@@ -5,10 +5,11 @@ versions follow [Semantic Versioning](https://semver.org/).
 
 ## [0.2.0] - unreleased
 
-Make AI-sounding text read like you wrote it, and see what changed in each version.
+Make AI-sounding text read like you wrote it, lay notes out as Markdown, and see what changed in each version.
 
 ### Added
 - A Natural tone in Change tone: it rewrites text the way a person would write it, without the hype, stock phrases and long dashes of AI writing, and keeps every fact. Write and Full reply can use it too.
+- Markdown in Format: headings, steps, lists, code marks and tables, ready to paste into GitHub, Notion or Obsidian.
 - What's new: after an update, the new version's notes open once over the window; pick any version to read its notes, or open them from Settings, About.
 - Settings, About links to the product page, the source code, donations and more apps.
 

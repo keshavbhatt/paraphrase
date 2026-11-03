@@ -96,6 +96,7 @@ QString presetIcon(const QString& preset)
         {u"bullets"_s, u"list"_s},
         {u"table"_s, u"table"_s},
         {u"email"_s, u"mail"_s},
+        {u"markdown"_s, u"heading"_s},
     };
     return kIcons.value(preset);
 }

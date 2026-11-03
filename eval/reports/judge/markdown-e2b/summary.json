@@ -1,0 +1,34 @@
+{
+ "acceptable_pct": {
+  "md-m2-all": 60.7,
+  "md-m3-all": 67.9
+ },
+ "judged": {
+  "md-m2-all": 28,
+  "md-m3-all": 28
+ },
+ "better": {
+  "md-m2-all": 4,
+  "tie": 20,
+  "md-m3-all": 4
+ },
+ "problems": {
+  "md-m2-all": {
+   "wrong_format": 6,
+   "info_added": 6,
+   "content_lost": 2,
+   "obeyed_instruction": 1
+  },
+  "md-m3-all": {
+   "info_added": 6,
+   "content_lost": 4,
+   "wrong_format": 3,
+   "fact_changed": 1,
+   "obeyed_instruction": 1
+  }
+ },
+ "acceptable_by_skill": {
+  "format.markdown md-m2-all": "17/28",
+  "format.markdown md-m3-all": "19/28"
+ }
+}
