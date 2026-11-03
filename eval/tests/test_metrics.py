@@ -282,3 +282,17 @@ def test_added_english_lines_counts_english_greetings_around_hindi() -> None:
     kept = "नमस्ते,\n\nमैंने इनवाइट भेज दिया है।\n\nधन्यवाद,\nMiro"
     assert metrics.added_english_lines("hi", text, kept) == 0
     assert metrics.added_english_lines("hinglish", text, added) == 0
+
+
+def test_ai_tells() -> None:
+    hyped = (
+        "Exciting news! We're thrilled to announce our seamless new app: a pivotal step. "
+        "It's not just about speed, it's about you. The result? Less waiting."
+    )
+    kinds = metrics.ai_tells(hyped)
+    for kind in ("cheer", "ai_word", "not_just", "staged"):
+        assert kind in kinds, kind
+    assert kinds.count("cheer") == 2
+    plain = "Our new app is out. Booking is quick, so there is less waiting - on most days."
+    assert metrics.ai_tells(plain) == ["dash"]
+    assert metrics.ai_tells("The well-known 2-3 pm slot is free.") == []

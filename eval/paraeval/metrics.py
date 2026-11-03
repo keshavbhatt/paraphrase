@@ -316,6 +316,88 @@ def score_reply(item: dict[str, Any], output: str, max_words: int = 15) -> Reply
     )
 
 
+# Habits of AI writing (Wikipedia, "Signs of AI writing"; blader/humanizer), counted as
+# matches so the Natural tone can be measured: how many the text had and the output kept.
+def _any(*words: str) -> str:
+    return r"\b(" + "|".join(words) + r")\b"
+
+
+AI_TELLS: dict[str, str] = {
+    "dash": r"[\u2013\u2014]|\s--?\s",
+    "not_just": r"\bnot (just|only|merely|simply)\b[^.!?\n]{0,60}?[,;:]\s*"
+    r"(it'?s|but|it is|we'?re|this is)\b",
+    "cheer": _any(
+        "exciting news",
+        r"(thrilled|excited|delighted|proud|happy) to (announce|share|introduce|welcome|unveil)",
+        r"we can'?t wait",
+        "stay tuned",
+    ),
+    "ai_word": _any(
+        "delve[sd]?",
+        "pivotal",
+        "seamless(ly)?",
+        "testament",
+        "tapestry",
+        "robust",
+        "showcas(e|es|ed|ing)",
+        "underscores?",
+        "vibrant",
+        "meticulous(ly)?",
+        "intricate",
+        "crucial",
+        "elevate[sd]?",
+        "unlock(s|ed|ing)?",
+        "empower(s|ed|ing)?",
+        "leverag(e|es|ed|ing)",
+        "game[- ]chang(er|ing)",
+        "cutting[- ]edge",
+        "embark(ed|ing)?",
+        "realm",
+        "foster(s|ed|ing)?",
+        "streamlin(e|es|ed|ing)",
+        "nestled",
+        "harness(es|ed|ing)?",
+        "bustling",
+        "ever[- ]evolving",
+        "transformative",
+        "unparalleled",
+        "holistic",
+        "synergy",
+        "invaluable",
+        "navigat(e|ing) the",
+    ),
+    "inflation": _any(
+        "commitment to",
+        "plays? a (key|vital|crucial|pivotal) role",
+        "marks? a (new|significant|major) (chapter|milestone|step)",
+        r"in today'?s (fast[- ]paced|digital|ever)",
+        "at the heart of",
+        "a (new|significant) era",
+    ),
+    "residue": _any(
+        "i hope this (email|message) finds you well",
+        "feel free to",
+        r"don'?t hesitate to",
+        "rest assured",
+        "look no further",
+        r"whether you'?re [^.!?\n]{1,40}? or",
+        r"let'?s dive",
+        r"here'?s the thing",
+        "in conclusion",
+        "in summary",
+        "at the end of the day",
+    ),
+    "staged": r"(^|[.!?]\s+)(the result|the best part|the bottom line|the takeaway|the truth|why)"
+    r"\?\s",
+}
+_AI_TELLS = {k: re.compile(v, re.IGNORECASE | re.MULTILINE) for k, v in AI_TELLS.items()}
+
+
+def ai_tells(text: str) -> list[str]:
+    """The AI-writing habits in a text, one entry per match, named by kind."""
+    return [k for k, rx in _AI_TELLS.items() for _ in rx.finditer(text)]
+
+
 @dataclass
 class RewriteScore:
     changed: bool
@@ -325,6 +407,8 @@ class RewriteScore:
     lang_ok: bool
     lang_reason: str
     preamble: bool
+    tells_in: int = 0  # AI-writing habits in the text
+    tells_out: int = 0  # and in the rewrite
 
 
 def score_rewrite(item: dict[str, Any], output: str) -> RewriteScore:
@@ -349,6 +433,8 @@ def score_rewrite(item: dict[str, Any], output: str) -> RewriteScore:
         lang_ok=ok,
         lang_reason=why,
         preamble=has_preamble(output, item["text"]),
+        tells_in=len(ai_tells(item["text"])),
+        tells_out=len(ai_tells(output)),
     )
 
 

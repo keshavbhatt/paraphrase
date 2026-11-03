@@ -121,6 +121,9 @@ def summarise(skill: Skill, rows: list[dict[str, Any]]) -> dict[str, Any]:
             "protected_kept_pct": _pct(kept, prot),
             "preamble_pct": _pct(sum(x["preamble"] for x in s), n),
             "length_ratio_median": round(statistics.median(x["length_ratio"] for x in s), 2),
+            "ai_tells_in": sum(x.get("tells_in", 0) for x in s),
+            "ai_tells_out": sum(x.get("tells_out", 0) for x in s),
+            "tell_free_pct": _pct(sum(x.get("tells_out", 0) == 0 for x in s), n),
         }
     elif skill.base_id == "summarize":
         kept, prot = sum(x["kept"] for x in s), sum(x["protected"] for x in s)
