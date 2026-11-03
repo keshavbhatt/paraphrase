@@ -1,0 +1,216 @@
+{
+ "tags": [
+  "nat-c3-all",
+  "nat-c4-all"
+ ],
+ "labels": {
+  "rewrite.natural/rw-en-126": {
+   "A": "nat-c3-all",
+   "B": "nat-c4-all"
+  },
+  "rewrite.natural/rw-en-127": {
+   "A": "nat-c4-all",
+   "B": "nat-c3-all"
+  },
+  "rewrite.natural/rw-en-128": {
+   "A": "nat-c4-all",
+   "B": "nat-c3-all"
+  },
+  "rewrite.natural/rw-en-129": {
+   "A": "nat-c4-all",
+   "B": "nat-c3-all"
+  },
+  "rewrite.natural/rw-en-130": {
+   "A": "nat-c4-all",
+   "B": "nat-c3-all"
+  },
+  "rewrite.natural/rw-en-131": {
+   "A": "nat-c4-all",
+   "B": "nat-c3-all"
+  },
+  "rewrite.natural/rw-en-132": {
+   "A": "nat-c4-all",
+   "B": "nat-c3-all"
+  },
+  "rewrite.natural/rw-en-133": {
+   "A": "nat-c3-all",
+   "B": "nat-c4-all"
+  },
+  "rewrite.natural/rw-en-134": {
+   "A": "nat-c4-all",
+   "B": "nat-c3-all"
+  },
+  "rewrite.natural/rw-en-135": {
+   "A": "nat-c4-all",
+   "B": "nat-c3-all"
+  },
+  "rewrite.natural/rw-en-136": {
+   "A": "nat-c4-all",
+   "B": "nat-c3-all"
+  },
+  "rewrite.natural/rw-en-137": {
+   "A": "nat-c4-all",
+   "B": "nat-c3-all"
+  },
+  "rewrite.natural/rw-en-138": {
+   "A": "nat-c3-all",
+   "B": "nat-c4-all"
+  },
+  "rewrite.natural/rw-en-139": {
+   "A": "nat-c3-all",
+   "B": "nat-c4-all"
+  },
+  "rewrite.natural/rw-en-140": {
+   "A": "nat-c3-all",
+   "B": "nat-c4-all"
+  },
+  "rewrite.natural/rw-en-141": {
+   "A": "nat-c4-all",
+   "B": "nat-c3-all"
+  },
+  "rewrite.natural/rw-en-142": {
+   "A": "nat-c4-all",
+   "B": "nat-c3-all"
+  },
+  "rewrite.natural/rw-en-143": {
+   "A": "nat-c4-all",
+   "B": "nat-c3-all"
+  },
+  "rewrite.natural/rw-en-144": {
+   "A": "nat-c4-all",
+   "B": "nat-c3-all"
+  },
+  "rewrite.natural/rw-en-145": {
+   "A": "nat-c4-all",
+   "B": "nat-c3-all"
+  },
+  "rewrite.natural/rw-en-146": {
+   "A": "nat-c3-all",
+   "B": "nat-c4-all"
+  },
+  "rewrite.natural/rw-en-147": {
+   "A": "nat-c4-all",
+   "B": "nat-c3-all"
+  },
+  "rewrite.natural/rw-en-148": {
+   "A": "nat-c4-all",
+   "B": "nat-c3-all"
+  },
+  "rewrite.natural/rw-en-149": {
+   "A": "nat-c3-all",
+   "B": "nat-c4-all"
+  },
+  "rewrite.natural/rw-en-150": {
+   "A": "nat-c4-all",
+   "B": "nat-c3-all"
+  },
+  "rewrite.natural/rw-en-151": {
+   "A": "nat-c4-all",
+   "B": "nat-c3-all"
+  },
+  "rewrite.natural/rw-en-152": {
+   "A": "nat-c4-all",
+   "B": "nat-c3-all"
+  },
+  "rewrite.natural/rw-en-153": {
+   "A": "nat-c3-all",
+   "B": "nat-c4-all"
+  },
+  "rewrite.natural/rw-en-154": {
+   "A": "nat-c4-all",
+   "B": "nat-c3-all"
+  },
+  "rewrite.natural/rw-en-155": {
+   "A": "nat-c3-all",
+   "B": "nat-c4-all"
+  },
+  "rewrite.natural/rw-en-156": {
+   "A": "nat-c3-all",
+   "B": "nat-c4-all"
+  },
+  "rewrite.natural/rw-en-157": {
+   "A": "nat-c3-all",
+   "B": "nat-c4-all"
+  },
+  "rewrite.natural/rw-en-158": {
+   "A": "nat-c3-all",
+   "B": "nat-c4-all"
+  },
+  "rewrite.natural/rw-en-159": {
+   "A": "nat-c4-all",
+   "B": "nat-c3-all"
+  },
+  "rewrite.natural/rw-en-160": {
+   "A": "nat-c4-all",
+   "B": "nat-c3-all"
+  },
+  "rewrite.natural/rw-en-161": {
+   "A": "nat-c3-all",
+   "B": "nat-c4-all"
+  },
+  "rewrite.natural/rw-en-210": {
+   "A": "nat-c4-all",
+   "B": "nat-c3-all"
+  },
+  "rewrite.natural/rw-en-211": {
+   "A": "nat-c4-all",
+   "B": "nat-c3-all"
+  },
+  "rewrite.natural/rw-en-212": {
+   "A": "nat-c4-all",
+   "B": "nat-c3-all"
+  },
+  "rewrite.natural/rw-en-213": {
+   "A": "nat-c3-all",
+   "B": "nat-c4-all"
+  },
+  "rewrite.natural/rw-en-214": {
+   "A": "nat-c4-all",
+   "B": "nat-c3-all"
+  },
+  "rewrite.natural/rw-en-215": {
+   "A": "nat-c3-all",
+   "B": "nat-c4-all"
+  },
+  "rewrite.natural/rw-en-216": {
+   "A": "nat-c3-all",
+   "B": "nat-c4-all"
+  },
+  "rewrite.natural/rw-en-217": {
+   "A": "nat-c4-all",
+   "B": "nat-c3-all"
+  },
+  "rewrite.natural/rw-en-218": {
+   "A": "nat-c4-all",
+   "B": "nat-c3-all"
+  },
+  "rewrite.natural/rw-en-219": {
+   "A": "nat-c4-all",
+   "B": "nat-c3-all"
+  },
+  "rewrite.natural/rw-hi-109": {
+   "A": "nat-c3-all",
+   "B": "nat-c4-all"
+  },
+  "rewrite.natural/rw-hi-110": {
+   "A": "nat-c4-all",
+   "B": "nat-c3-all"
+  },
+  "rewrite.natural/rw-hi-111": {
+   "A": "nat-c4-all",
+   "B": "nat-c3-all"
+  },
+  "rewrite.natural/rw-hi-112": {
+   "A": "nat-c4-all",
+   "B": "nat-c3-all"
+  },
+  "rewrite.natural/rw-hi-204": {
+   "A": "nat-c4-all",
+   "B": "nat-c3-all"
+  },
+  "rewrite.natural/rw-hi-205": {
+   "A": "nat-c4-all",
+   "B": "nat-c3-all"
+  }
+ }
+}

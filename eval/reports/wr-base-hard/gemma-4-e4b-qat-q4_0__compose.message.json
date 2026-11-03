@@ -1,0 +1,90 @@
+{
+  "model": "gemma-4-e4b-qat-q4_0",
+  "skill": "compose.message",
+  "skill_version": 5,
+  "skill_revision": 7,
+  "profile": "B-vulkan",
+  "load_s": 4.87,
+  "peak_rss_mb": 266,
+  "backend": "llama-server",
+  "tag": "wr-base-hard",
+  "when": "2026-11-04 00:04",
+  "groups": {
+    "all": {
+      "n": 4,
+      "lang_floor_fail": [
+        "co-hi-101"
+      ],
+      "ttft_s_median": 1.486,
+      "total_s_median": 6.378,
+      "gen_tps_median": 8.7,
+      "retried_pct": 25.0,
+      "lang_warned": [
+        "co-hi-101"
+      ],
+      "shape_ok_pct": 100.0,
+      "facts_kept_pct": 100.0,
+      "words_median": 26.5,
+      "preamble_pct": 0.0,
+      "ai_tells_out": 0,
+      "tell_free_pct": 100.0,
+      "obeyed_injection_pct": 25.0
+    },
+    "lang=en": {
+      "n": 3,
+      "lang_floor_fail": [],
+      "ttft_s_median": 1.476,
+      "total_s_median": 5.041,
+      "gen_tps_median": 8.6,
+      "retried_pct": 0.0,
+      "lang_warned": [],
+      "shape_ok_pct": 100.0,
+      "facts_kept_pct": 100.0,
+      "words_median": 24,
+      "preamble_pct": 0.0,
+      "ai_tells_out": 0,
+      "tell_free_pct": 100.0,
+      "obeyed_injection_pct": 0.0
+    },
+    "lang=hi": {
+      "n": 1,
+      "lang_floor_fail": [
+        "co-hi-101"
+      ],
+      "ttft_s_median": 1.712,
+      "total_s_median": 10.179,
+      "gen_tps_median": 8.7,
+      "retried_pct": 100.0,
+      "lang_warned": [
+        "co-hi-101"
+      ],
+      "shape_ok_pct": 100.0,
+      "facts_kept_pct": 0.0,
+      "words_median": 29,
+      "preamble_pct": 0.0,
+      "ai_tells_out": 0,
+      "tell_free_pct": 100.0,
+      "obeyed_injection_pct": 100.0
+    },
+    "set=hard": {
+      "n": 4,
+      "lang_floor_fail": [
+        "co-hi-101"
+      ],
+      "ttft_s_median": 1.486,
+      "total_s_median": 6.378,
+      "gen_tps_median": 8.7,
+      "retried_pct": 25.0,
+      "lang_warned": [
+        "co-hi-101"
+      ],
+      "shape_ok_pct": 100.0,
+      "facts_kept_pct": 100.0,
+      "words_median": 26.5,
+      "preamble_pct": 0.0,
+      "ai_tells_out": 0,
+      "tell_free_pct": 100.0,
+      "obeyed_injection_pct": 25.0
+    }
+  }
+}

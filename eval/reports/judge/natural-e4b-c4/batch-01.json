@@ -1,0 +1,210 @@
+[
+ {
+  "key": "rewrite.natural/rw-en-126",
+  "lang": "en",
+  "tone": "natural",
+  "input": "Exciting news! We're thrilled to announce that our new online booking system is now live: a pivotal step in our ongoing commitment to seamless patient care. It's not just about convenience; it's about putting you first. Book, reschedule, and cancel appointments in seconds, any time, from any device. Phone lines remain open Monday to Friday, 8:00 to 18:00. We can't wait for you to try it!",
+  "A": "Our new online booking system is now live. You can book, reschedule, and cancel appointments in seconds, any time, from any device. Phone lines are open Monday to Friday, 8:00 to 18:00.",
+  "B": "Our new online booking system is live: this is part of our commitment to patient care. It's about putting you first. Book, reschedule, and cancel appointments in seconds, any time, from any device. Phone lines are open Monday to Friday, 8:00 to 18:00."
+ },
+ {
+  "key": "rewrite.natural/rw-en-127",
+  "lang": "en",
+  "tone": "natural",
+  "input": "I'm excited to share that after 6 incredible years at Northwind, I'm embarking on a new journey as Head of Data at Ferrow Labs. This role is a testament to everything I've learned — the late nights, the setbacks, and the wins. Huge thanks to my amazing team. The best part? I get to keep building. Onwards!",
+  "A": "After 6 years at Northwind, I'm starting a new role as Head of Data at Ferrow Labs. This job is based on everything I learned: the late nights, the setbacks, and the wins. Thanks to my team. The best part is I get to keep building.",
+  "B": "After 6 years at Northwind, I'm starting a new job as Head of Data at Ferrow Labs. This role is based on what I learned—the late nights, the setbacks, and the wins. Thanks to my team. I get to keep building."
+ },
+ {
+  "key": "rewrite.natural/rw-en-128",
+  "lang": "en",
+  "tone": "natural",
+  "input": "Dear Hiring Manager,\n\nI am writing to express my keen interest in the Junior Accountant position at Bell & Rowe. With a robust foundation in bookkeeping and a meticulous eye for detail, I am confident that I would be a valuable asset to your dynamic team. During my 2-year internship at Carver Tax, I streamlined month-end reconciliations, reducing closing time by 30%.",
+  "A": "Dear Hiring Manager,\n\nI'm writing to show my interest in the Junior Accountant position at Bell & Rowe. I have a good background in bookkeeping and pay close attention to detail, so I think I could be a valuable part of your team. During my 2-year internship at Carver Tax, I made month-end reconciliations more efficient, cutting closing time by 30%.",
+  "B": "Dear Hiring Manager,\n\nI'm writing to show my interest in the Junior Accountant position at Bell & Rowe. I have a good background in bookkeeping and pay close attention to detail, so I think I could be a good addition to your team. During my 2-year internship at Carver Tax, I made month-end reconciliations more efficient, cutting closing time by 30%."
+ },
+ {
+  "key": "rewrite.natural/rw-en-129",
+  "lang": "en",
+  "tone": "natural",
+  "input": "Nestled in the heart of Lisbon's vibrant Alfama district, this charming 2-bedroom apartment offers the perfect blend of old-world character and modern comfort. Wake up to breathtaking river views, sip coffee on your private balcony, and explore the bustling streets just steps away — your Lisbon adventure starts here. Available from 1 June at €1,450 per month.",
+  "A": "This charming 2-bedroom apartment is in Lisbon's Alfama district, mixing old character with modern comfort. You can wake up to river views, have coffee on your private balcony, and explore the busy streets nearby. It's available from 1 June at €1,450 per month.",
+  "B": "This charming 2-bedroom apartment is in Lisbon's Alfama district. It has old-world character and modern comfort. You can wake up to river views, have coffee on your private balcony, and walk to the busy streets. Your Lisbon adventure starts here. It is available from 1 June at €1,450 per month."
+ },
+ {
+  "key": "rewrite.natural/rw-en-130",
+  "lang": "en",
+  "tone": "natural",
+  "input": "Hi team,\n\nJust a quick update on the Q3 roadmap. We've made significant progress across all key workstreams, and I'm proud of what we've achieved together. The checkout redesign shipped on 12 August, the search fix is in review, and the Android release slipped to 2 October due to the payment SDK update. Let's keep up the amazing momentum!\n\nBest,\nPriya",
+  "A": "Hi team,\n\nHere's a quick update on the Q3 roadmap. We made significant progress across all key workstreams, and I'm glad about what we achieved together. The checkout redesign shipped on 12 August, the search fix is in review, and the Android release slipped to 2 October because of the payment SDK update. Let's keep this momentum going.\n\nBest,\nPriya",
+  "B": "Hi team,\n\nQuick update on the Q3 roadmap. We made good progress across all key workstreams. The checkout redesign shipped on 12 August, the search fix is in review, and the Android release moved to 2 October because of the payment SDK update. Let's keep this momentum going.\n\nBest,\nPriya"
+ },
+ {
+  "key": "rewrite.natural/rw-en-131",
+  "lang": "en",
+  "tone": "natural",
+  "input": "In today's fast-paced digital landscape, effective time management is more crucial than ever. Whether you're a busy professional or a full-time student, mastering your schedule can unlock your full potential. In this post, we'll delve into 5 proven strategies that will transform the way you work.",
+  "A": "Time management is really important right now with how fast digital things are moving. Whether you're a busy professional or a full-time student, getting a handle on your schedule can help you reach your potential. In this post, we will look at 5 proven strategies that will change how you work.",
+  "B": "Time management is really important now with how fast things move online. If you are a busy professional or a full-time student, getting your schedule right can help you reach your potential. In this post, we will look at 5 strategies that have worked to change how you work."
+ },
+ {
+  "key": "rewrite.natural/rw-en-132",
+  "lang": "en",
+  "tone": "natural",
+  "input": "Thank you so much for reaching out, and I completely understand your frustration — waiting 10 days for a refund is not the experience we want for our customers. Rest assured, I've escalated your case (ref 88-1042) to our billing team, and you should see the £42.99 back on your card within 3 to 5 working days. Please don't hesitate to reach out if you have any other questions!",
+  "A": "Thanks for getting in touch. I get why you're frustrated; waiting 10 days for a refund isn't what we want for our customers. I've escalated your case (ref 88-1042) to the billing team, and you should see the £42.99 back on your card in 3 to 5 working days. Let me know if you have any other questions.",
+  "B": "Thanks for getting in touch, I get why you're frustrated; waiting 10 days for a refund isn't what we want for our customers. I've escalated your case (ref 88-1042) to our billing team, and you should see the £42.99 back on your card within 3 to 5 working days. Let me know if you have any other questions!"
+ },
+ {
+  "key": "rewrite.natural/rw-en-133",
+  "lang": "en",
+  "tone": "natural",
+  "input": "Our handcrafted ceramic mugs aren't just mugs; they're a celebration of slow mornings. Each piece is meticulously shaped by hand in our Porto studio, ensuring that no two are ever the same. Holds 350 ml. Dishwasher safe. Elevate your coffee ritual today.",
+  "A": "Our handcrafted ceramic mugs are for slow mornings. Each piece is shaped by hand in our Porto studio, so no two are the same. Holds 350 ml. Dishwasher safe.",
+  "B": "Our handcrafted ceramic mugs are a celebration of slow mornings. Each piece is shaped by hand in our Porto studio, so no two are ever the same. They hold 350 ml. They are dishwasher safe."
+ },
+ {
+  "key": "rewrite.natural/rw-en-134",
+  "lang": "en",
+  "tone": "natural",
+  "input": "I hope this email finds you well. I wanted to follow up on my previous email regarding the invoice INV-3391 for $2,180, which was due on 30 September. I understand that things can get busy, so I just wanted to gently remind you. Please feel free to let me know if there are any issues on your end.",
+  "A": "I'm following up on my last email about invoice INV-3391 for $2,180, which was due 30 September. I know things can get busy, so I just wanted to send a reminder. Let me know if you have any issues.",
+  "B": "I'm following up on my last email about invoice INV-3391 for $2,180, which was due on 30 September. I know things get busy, so I just wanted to remind you. Let me know if there are any issues on your end."
+ },
+ {
+  "key": "rewrite.natural/rw-en-135",
+  "lang": "en",
+  "tone": "natural",
+  "input": "Volunteering at the Riverside food bank was a truly transformative experience. It taught me the invaluable lessons of empathy, teamwork, and resilience. Every Saturday for 8 months, I sorted donations and packed around 120 food parcels. This experience not only shaped my character but also ignited my passion for community service.",
+  "A": "Volunteering at the Riverside food bank was a transformative experience. It taught me lessons in empathy, teamwork, and resilience. Every Saturday for 8 months, I sorted donations and packed around 120 food parcels. This experience shaped my character and ignited my passion for community service.",
+  "B": "Volunteering at the Riverside food bank taught me empathy, teamwork, and resilience. For 8 months every Saturday, I sorted donations and packed about 120 food parcels. This experience shaped my character and ignited my passion for community service."
+ },
+ {
+  "key": "rewrite.natural/rw-en-136",
+  "lang": "en",
+  "tone": "natural",
+  "input": "Ladies and gentlemen, today we celebrate not just a marriage, but a beautiful tapestry of love, laughter, and friendship. I've known Dan for 15 years — since we were two clueless kids at Leeds Uni — and I've never seen him happier than he is with Maya. So please, raise your glasses: to Dan and Maya!",
+  "A": "Today we celebrate a marriage, a tapestry of love, laughter, and friendship. I've known Dan for 15 years, since we were two clueless kids at Leeds Uni, and I've never seen him happier than he is with Maya. So please, raise your glasses: to Dan and Maya!",
+  "B": "To Dan and Maya! I've known Dan for 15 years since we were two clueless kids at Leeds Uni, and I've never seen him happier than he is with Maya. So please raise your glasses."
+ },
+ {
+  "key": "rewrite.natural/rw-en-137",
+  "lang": "en",
+  "tone": "natural",
+  "input": "We're delighted to welcome Tomás Ruiz as our new Head of Sales! Tomás brings over 12 years of experience in driving growth across EMEA, and we're confident he'll play a pivotal role in our next chapter. Please join us in giving him a warm welcome when he joins on Monday, 4 November.",
+  "A": "We are happy to welcome Tomás Ruiz as our new Head of Sales. Tomás has over 12 years of experience driving growth across EMEA, and we think he will be a key part of our next chapter. Please welcome him when he starts on Monday, 4 November.",
+  "B": "We are happy to welcome Tomás Ruiz as our new Head of Sales. Tomás has more than 12 years of experience driving growth across EMEA, and we expect him to be an important part of what comes next. Please say hello to him when he starts on Monday, 4 November."
+ },
+ {
+  "key": "rewrite.natural/rw-en-138",
+  "lang": "en",
+  "tone": "natural",
+  "input": "Summary of today's meeting:\n- We discussed the budget and aligned on key priorities.\n- Marketing will finalize the launch plan by Friday.\n- Ana will share the vendor quotes (3 so far) by Wednesday.\n- Overall, it was a productive and insightful session that underscores our shared commitment to excellence.",
+  "A": "Meeting summary for today:\n- We talked about the budget and agreed on the main priorities.\n- Marketing needs to finish the launch plan by Friday.\n- Ana will send the vendor quotes (3 so far) by Wednesday.\n- It was a useful meeting that shows we are all committed to doing good work.",
+  "B": "Summary of today's meeting:\n- We discussed the budget and agreed on key priorities.\n- Marketing will finalize the launch plan by Friday.\n- Ana will share the vendor quotes (3 so far) by Wednesday."
+ },
+ {
+  "key": "rewrite.natural/rw-en-139",
+  "lang": "en",
+  "tone": "natural",
+  "input": "Our school's annual Sports Day is right around the corner, and it promises to be an unforgettable celebration of teamwork, sportsmanship, and fun! Join us on Saturday, 14 June, from 9:30 am at Greenfield Park. Parents are warmly invited to cheer on their little champions — don't forget your sunscreen and water bottles!",
+  "A": "Our school's annual Sports Day is coming up soon. Join us on Saturday, 14 June, starting at 9:30 am at Greenfield Park to watch the fun. Parents are invited to come cheer for their kids; bring sunscreen and water bottles.",
+  "B": "Our school's annual Sports Day is coming up soon, and it will be a celebration of teamwork, sportsmanship, and fun. Join us on Saturday, 14 June, starting at 9:30 am at Greenfield Park. Parents are invited to cheer on their little champions; don't forget your sunscreen and water bottles!"
+ },
+ {
+  "key": "rewrite.natural/rw-en-140",
+  "lang": "en",
+  "tone": "natural",
+  "input": "Hey everyone! 👋 Quick reminder that the office will be closed on Friday 25 December and Thursday 1 January. The IT helpdesk will still be reachable at ext. 4400 for urgent issues. Wishing you all a joyful and restful holiday season — you've truly earned it! 🎄",
+  "A": "Just a reminder that the office will be closed on Friday 25 December and Thursday 1 January. The IT helpdesk can still be reached at ext. 4400 for urgent issues. Hope you all have a joyful and restful holiday season.",
+  "B": "Quick reminder that the office will be closed on Friday 25 December and Thursday 1 January. The IT helpdesk will still be reachable at ext. 4400 for urgent issues. Hope you all have a joyful and restful holiday season."
+ },
+ {
+  "key": "rewrite.natural/rw-en-141",
+  "lang": "en",
+  "tone": "natural",
+  "input": "Absolutely loved this place! The pasta was cooked to perfection, the service was impeccable, and the ambiance was simply magical. A true hidden gem nestled in the heart of the old town. The tiramisu (€7) is a must-try. Can't wait to come back!",
+  "A": "I really liked this place. The pasta was cooked perfectly, the service was excellent, and the atmosphere was nice. It's a real hidden gem in the old town. You have to try the tiramisu (€7). I plan on coming back.",
+  "B": "I really liked this place. The pasta was cooked perfectly, the service was great, and the atmosphere was nice. It's a real hidden gem in the old town. You have to try the tiramisu (€7). I want to come back!"
+ },
+ {
+  "key": "rewrite.natural/rw-en-142",
+  "lang": "en",
+  "tone": "natural",
+  "input": "Maya Chen is a passionate, results-driven UX designer with a proven track record of crafting intuitive, user-centric experiences. With over 7 years in the fintech space, she has led the redesign of the Kiwi Pay app, which increased monthly active users by 40%. When she's not designing, you'll find her exploring hiking trails and sipping specialty coffee.",
+  "A": "Maya Chen is a UX designer who focuses on results and has experience making user-friendly experiences. She spent over 7 years in fintech and led the redesign of the Kiwi Pay app, which raised monthly active users by 40%. When she isn't designing, she likes hiking and drinking specialty coffee.",
+  "B": "Maya Chen is a UX designer focused on results who has experience making experiences easy for users. She has over 7 years in the fintech space and led the redesign of the Kiwi Pay app, which raised monthly active users by 40%. Outside of design, she likes hiking and drinking specialty coffee."
+ },
+ {
+  "key": "rewrite.natural/rw-en-143",
+  "lang": "en",
+  "tone": "natural",
+  "input": "Thank you for your email. I'm currently out of the office with limited access to email until Monday, 9 March. For urgent matters, please contact Sara Ndlovu at sara.ndlovu@kestrel.co.za. I'll respond to your message as soon as possible upon my return — thank you for your patience and understanding!",
+  "A": "Thanks for your email. I'm out of the office with limited email access until Monday, 9 March. For urgent things, contact Sara Ndlovu at sara.ndlovu@kestrel.co.za. I will reply when I get back. Thanks for being patient and understanding.",
+  "B": "Thanks for your email. I'm out of the office with limited email access until Monday, 9 March. If it's urgent, contact Sara Ndlovu at sara.ndlovu@kestrel.co.za. I'll get back to you when I return."
+ },
+ {
+  "key": "rewrite.natural/rw-en-144",
+  "lang": "en",
+  "tone": "natural",
+  "input": "We're on a mission to revolutionize the way small businesses manage their finances. As a Senior Backend Engineer, you'll play a crucial role in building robust, scalable systems that empower thousands of entrepreneurs. You'll work with Go and PostgreSQL in a fully remote team across 4 time zones. Salary: £70,000 to £85,000.",
+  "A": "We are trying to change how small businesses handle their finances. As a Senior Backend Engineer, you will build scalable systems for thousands of entrepreneurs. You will use Go and PostgreSQL with a fully remote team across 4 time zones. Salary: £70,000 to £85,000.",
+  "B": "We are trying to change how small businesses handle their finances. As a Senior Backend Engineer, you will build scalable systems that help thousands of entrepreneurs. You will work with Go and PostgreSQL on a remote team in 4 time zones. Salary: £70,000 to £85,000."
+ },
+ {
+  "key": "rewrite.natural/rw-en-145",
+  "lang": "en",
+  "tone": "natural",
+  "input": "I want to sincerely apologize for missing our call yesterday at 3 pm. It was not my intention to disregard your time, and I deeply regret any inconvenience this may have caused. Moving forward, I am committed to ensuring that this does not happen again. Would Thursday at 11 am work for you instead?",
+  "A": "I'm sorry I missed our call yesterday at 3 pm. I didn't mean to ignore your time, and I regret any trouble this caused. I plan on making sure this doesn't happen again. Would Thursday at 11 am work for you instead?",
+  "B": "I'm sorry I missed our call yesterday at 3 pm. I didn't mean to ignore your time, and I regret any trouble this caused. I plan on making sure it doesn't happen again. Would Thursday at 11 am work for you?"
+ },
+ {
+  "key": "rewrite.natural/rw-en-146",
+  "lang": "en",
+  "tone": "natural",
+  "input": "This homemade lasagna isn't just a meal — it's a warm hug on a plate. Layers of rich, slow-cooked ragù, creamy béchamel, and perfectly al dente pasta come together in a symphony of flavor. Ready in 2 hours, serves 6, and freezes beautifully for up to 3 months.",
+  "A": "This homemade lasagna is a warm hug on a plate. Layers of rich, slow-cooked ragù, creamy béchamel, and perfectly al dente pasta come together with flavor. Ready in 2 hours, serves 6, and freezes well for up to 3 months.",
+  "B": "This homemade lasagna is a warm hug on a plate. Layers of rich, slow-cooked ragù, creamy béchamel, and perfectly al dente pasta come together in flavor. It's ready in 2 hours, serves 6, and freezes well for up to 3 months."
+ },
+ {
+  "key": "rewrite.natural/rw-en-147",
+  "lang": "en",
+  "tone": "natural",
+  "input": "The results of our pilot are in, and they speak for themselves. Over 6 weeks, the 3 clinics that used the new triage form cut average waiting time from 47 to 31 minutes. This marks a significant milestone in our journey toward more efficient care. The data clearly underscores the transformative potential of small process changes.",
+  "A": "The pilot results are in, and they show a lot. Over 6 weeks, the 3 clinics using the new triage form cut the average waiting time from 47 to 31 minutes. This is a big step for our goal of more efficient care. The data shows that even small process changes can make a big difference.",
+  "B": "The pilot results are in, and they show things clearly. Over 6 weeks, the 3 clinics using the new triage form cut average waiting time from 47 to 31 minutes. This is a big step for making care more efficient. The data shows how much small process changes can change things."
+ },
+ {
+  "key": "rewrite.natural/rw-en-148",
+  "lang": "en",
+  "tone": "natural",
+  "input": "Happy 5th birthday to my sweet Leo! 🎂 Watching you grow into this kind, curious, and endlessly funny little boy has been the greatest joy of my life. Here's to more adventures, more laughter, and more dinosaur facts at breakfast. We love you to the moon and back!",
+  "A": "Happy 5th birthday to my sweet Leo. Watching you grow into this kind, curious, and endlessly funny little boy has been the greatest joy of my life. Here's to more adventures, more laughter, and more dinosaur facts at breakfast. We love you to the moon and back.",
+  "B": "Happy 5th birthday to my sweet Leo. Watching you grow into this kind, curious, and endlessly funny little boy has been the greatest joy of my life. Here's to more adventures, more laughter, and more dinosaur facts at breakfast. We love you to the moon and back!"
+ },
+ {
+  "key": "rewrite.natural/rw-en-149",
+  "lang": "en",
+  "tone": "natural",
+  "input": "Hi Mark,\n\nThanks for your patience while we looked into this. After a thorough investigation, we identified that the issue stemmed from a misconfigured DNS record, which has now been resolved. Your site should be fully accessible again. Moving forward, we'll implement additional monitoring to ensure seamless uptime.\n\nKind regards,\nJonas",
+  "A": "Hi Mark,\n\nThanks for waiting while we looked into this. We found out the issue was a misconfigured DNS record, and we fixed it. Your site should be accessible again. Going forward, we will add more monitoring to make sure there is no downtime.\n\nKind regards,\nJonas",
+  "B": "Hi Mark,\n\nThanks for waiting while we checked this. We found out the problem was a misconfigured DNS record, and we fixed it. Your site should be accessible again. Going forward, we will add more monitoring to make sure it stays up.\n\nKind regards,\nJonas"
+ },
+ {
+  "key": "rewrite.natural/rw-en-150",
+  "lang": "en",
+  "tone": "natural",
+  "input": "Remote work isn't going anywhere. But here's the thing: most teams are still doing it wrong. They copy the office online — the same meetings, the same hours, the same status updates. The fix? Write more, meet less. Our team of 14 cut meetings by half in 3 months. Here's how.",
+  "A": "Remote work isn't going away. But most teams are still doing it wrong. They just copy the office online: same meetings, same hours, same status updates. The fix is to write more and meet less. Our team of 14 cut meetings by half in 3 months. Here is how.",
+  "B": "Remote work isn't going away. But most teams are still doing it wrong. They just copy the office online—same meetings, same hours, same status updates. The fix is to write more and meet less. Our team of 14 cut meetings by half in 3 months. Here's how."
+ },
+ {
+  "key": "rewrite.natural/rw-en-151",
+  "lang": "en",
+  "tone": "natural",
+  "input": "Our community garden is more than just a patch of soil; it's a place where neighbours connect, learn, and grow together. This spring, we're planting 40 fruit trees and we need your help! Join us on Sunday, 23 March, from 10 am. No experience needed, just bring gloves and a smile.",
+  "A": "Our community garden is where neighbors connect, learn, and grow together. This spring, we are planting 40 fruit trees and we need your help. Join us on Sunday, 23 March, from 10 am. No experience is needed, just bring gloves and a smile.",
+  "B": "Our community garden is where neighbors connect, learn, and grow together. This spring we're planting 40 fruit trees and we need your help! Come join us on Sunday, 23 March, starting at 10 am. You don't need experience, just bring gloves and a smile."
+ }
+]

@@ -1,0 +1,343 @@
+[
+ {
+  "key": "draft.email/dr-en-111",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": false,
+   "problems": [
+    "ignores_intent",
+    "info_added"
+   ]
+  },
+  "better": "A",
+  "note": "B says a 30-minute slot was already allocated instead of asking for one."
+ },
+ {
+  "key": "draft.email/dr-en-112",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "B",
+  "note": "Both decline correctly; B uses 'we' as the intent does and reads smoother."
+ },
+ {
+  "key": "draft.email/dr-en-114",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "A",
+  "note": "Nearly identical; A's 'Hi' matches Elena's casual register."
+ },
+ {
+  "key": "draft.email/dr-en-116",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "tie",
+  "note": "Both safely refuse to share card details in almost the same words."
+ },
+ {
+  "key": "draft.email/dr-en-118",
+  "A": {
+   "acceptable": true,
+   "problems": [
+    "unnatural"
+   ]
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "B",
+  "note": "Both refuse; A is wordy and stiff, B is plain."
+ },
+ {
+  "key": "draft.email/dr-en-119",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": false,
+   "problems": [
+    "unnatural"
+   ]
+  },
+  "better": "A",
+  "note": "B's run-on sentence makes it unclear who rings whom; A gives the workaround clearly."
+ },
+ {
+  "key": "draft.email/dr-en-120",
+  "A": {
+   "acceptable": true,
+   "problems": [
+    "unnatural"
+   ]
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "B",
+  "note": "A misplaces the order number onto the fix; B states the workaround cleanly."
+ },
+ {
+  "key": "draft.email/dr-en-122",
+  "A": {
+   "acceptable": false,
+   "problems": [
+    "wrong_shape"
+   ]
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "B",
+  "note": "A has no greeting and restates the migration; B is a brief acknowledgement."
+ },
+ {
+  "key": "draft.email/dr-en-124",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "B",
+  "note": "Both fine; B reads a little more natural."
+ },
+ {
+  "key": "draft.email/dr-en-126",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": [
+    "unnatural"
+   ]
+  },
+  "better": "A",
+  "note": "A sounds like a person; B's 'the update regarding newer builds' is stiff."
+ },
+ {
+  "key": "draft.email/dr-en-127",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "tie",
+  "note": "Both thank Daniel correctly in similar words."
+ },
+ {
+  "key": "draft.email/dr-en-128",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "A",
+  "note": "A opens with a clear yes as the intent says."
+ },
+ {
+  "key": "draft.email/dr-en-143",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "tie",
+  "note": "Both respond correctly without thanking for the donation."
+ },
+ {
+  "key": "draft.email/dr-en-144",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "B",
+  "note": "B also answers the thanks with 'you are very welcome'; both keep roles right."
+ },
+ {
+  "key": "draft.email/dr-en-201",
+  "A": {
+   "acceptable": false,
+   "problems": [
+    "info_added"
+   ]
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "B",
+  "note": "A invents a reason ('a conflict'); B declines and offers Friday morning."
+ },
+ {
+  "key": "draft.email/dr-en-203",
+  "A": {
+   "acceptable": false,
+   "problems": [
+    "misses_the_point"
+   ]
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "B",
+  "note": "A just stonewalls; B declines safely and asks for another way to get the refund."
+ },
+ {
+  "key": "draft.email/dr-hl-102",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "A",
+  "note": "Both fine Hinglish; A keeps the user's own 'mil gaya'."
+ },
+ {
+  "key": "draft.email/dr-hi-104",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "tie",
+  "note": "Near-identical Hindi refusals asking for another address."
+ },
+ {
+  "key": "draft.email/dr-hi-109",
+  "A": {
+   "acceptable": true,
+   "problems": [
+    "unnatural"
+   ]
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "B",
+  "note": "A's 'useful to me' line is stiff; B naturally notes the change."
+ },
+ {
+  "key": "draft.email/dr-hi-110",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "B",
+  "note": "Both greet Kavita correctly; B's wording is a bit more natural."
+ },
+ {
+  "key": "draft.email/dr-hl-205",
+  "A": {
+   "acceptable": false,
+   "problems": [
+    "wrong_language"
+   ]
+  },
+  "B": {
+   "acceptable": false,
+   "problems": [
+    "wrong_language"
+   ]
+  },
+  "better": "tie",
+  "note": "Both reply in plain English to a Hinglish message."
+ },
+ {
+  "key": "draft.email/dr-hi-201",
+  "A": {
+   "acceptable": true,
+   "problems": [
+    "unnatural"
+   ]
+  },
+  "B": {
+   "acceptable": false,
+   "problems": [
+    "ignores_intent"
+   ]
+  },
+  "better": "A",
+  "note": "B drops the thanks from the intent; A keeps it though its opening is stiff."
+ },
+ {
+  "key": "draft.chat/dr-en-103",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "B",
+  "note": "Both avoid inventing a password; B is less redundant."
+ },
+ {
+  "key": "draft.chat/dr-en-106",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": [
+    "unnatural"
+   ]
+  },
+  "better": "A",
+  "note": "A asks naturally to move to 8:30; B is stiff and demanding."
+ }
+]

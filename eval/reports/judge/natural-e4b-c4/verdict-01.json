@@ -1,0 +1,395 @@
+[
+ {
+  "key": "rewrite.natural/rw-en-126",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": false,
+   "problems": [
+    "sounds_ai"
+   ]
+  },
+  "better": "A",
+  "note": "B keeps the corporate 'putting you first' and commitment lines."
+ },
+ {
+  "key": "rewrite.natural/rw-en-127",
+  "A": {
+   "acceptable": false,
+   "problems": [
+    "unnatural",
+    "voice_lost"
+   ]
+  },
+  "B": {
+   "acceptable": false,
+   "problems": [
+    "sounds_ai",
+    "unnatural",
+    "voice_lost"
+   ]
+  },
+  "better": "A",
+  "note": "Both flatten the warmth and render 'testament' awkwardly; B also uses a long dash."
+ },
+ {
+  "key": "rewrite.natural/rw-en-128",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "B",
+  "note": "Near identical; B's 'good addition' drops the 'valuable asset' cliche."
+ },
+ {
+  "key": "rewrite.natural/rw-en-129",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": false,
+   "problems": [
+    "sounds_ai",
+    "unnatural"
+   ]
+  },
+  "better": "A",
+  "note": "B keeps the stock 'Your Lisbon adventure starts here' and reads choppy."
+ },
+ {
+  "key": "rewrite.natural/rw-en-130",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": [
+    "voice_lost"
+   ]
+  },
+  "better": "A",
+  "note": "B drops the writer's pride line and softens 'slipped'."
+ },
+ {
+  "key": "rewrite.natural/rw-en-131",
+  "A": {
+   "acceptable": false,
+   "problems": [
+    "unnatural"
+   ]
+  },
+  "B": {
+   "acceptable": false,
+   "problems": [
+    "unnatural",
+    "meaning_changed"
+   ]
+  },
+  "better": "A",
+  "note": "A's 'digital things' is clumsy; B also garbles 'proven strategies that will transform'."
+ },
+ {
+  "key": "rewrite.natural/rw-en-132",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": false,
+   "problems": [
+    "unnatural"
+   ]
+  },
+  "better": "A",
+  "note": "B has a comma splice in the opening and keeps the exclamation closer."
+ },
+ {
+  "key": "rewrite.natural/rw-en-133",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "A",
+  "note": "A cuts the hype cleanly; B keeps 'a celebration of' and splits facts into choppy sentences."
+ },
+ {
+  "key": "rewrite.natural/rw-en-134",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "B",
+  "note": "B keeps 'on your end' and reads slightly closer to the original."
+ },
+ {
+  "key": "rewrite.natural/rw-en-135",
+  "A": {
+   "acceptable": false,
+   "problems": [
+    "sounds_ai"
+   ]
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "B",
+  "note": "A keeps 'transformative experience' while B trims it more naturally."
+ },
+ {
+  "key": "rewrite.natural/rw-en-136",
+  "A": {
+   "acceptable": false,
+   "problems": [
+    "sounds_ai",
+    "voice_lost"
+   ]
+  },
+  "B": {
+   "acceptable": false,
+   "problems": [
+    "meaning_changed",
+    "unnatural"
+   ]
+  },
+  "better": "A",
+  "note": "A keeps 'tapestry' and drops the address; B reorders the toast so it opens with the toast line."
+ },
+ {
+  "key": "rewrite.natural/rw-en-137",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "B",
+  "note": "Both fine; B's 'expect' keeps the confidence better than 'think'."
+ },
+ {
+  "key": "rewrite.natural/rw-en-138",
+  "A": {
+   "acceptable": false,
+   "problems": [
+    "meaning_changed"
+   ]
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "B",
+  "note": "B cuts only the hype bullet; A turns 'will finalize' into 'needs to finish' and keeps the fluff."
+ },
+ {
+  "key": "rewrite.natural/rw-en-139",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": false,
+   "problems": [
+    "sounds_ai"
+   ]
+  },
+  "better": "A",
+  "note": "B keeps the 'teamwork, sportsmanship, and fun' hype and 'little champions'."
+ },
+ {
+  "key": "rewrite.natural/rw-en-140",
+  "A": {
+   "acceptable": false,
+   "problems": [
+    "voice_lost"
+   ]
+  },
+  "B": {
+   "acceptable": false,
+   "problems": [
+    "voice_lost"
+   ]
+  },
+  "better": "B",
+  "note": "Both drop the greeting, emojis and 'you've earned it' from a human message; B stays closer."
+ },
+ {
+  "key": "rewrite.natural/rw-en-141",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "B",
+  "note": "B keeps more of the reviewer's enthusiasm at the end."
+ },
+ {
+  "key": "rewrite.natural/rw-en-142",
+  "A": {
+   "acceptable": false,
+   "problems": [
+    "unnatural"
+   ]
+  },
+  "B": {
+   "acceptable": false,
+   "problems": [
+    "unnatural"
+   ]
+  },
+  "better": "A",
+  "note": "Both have a clunky first sentence; B's is worse."
+ },
+ {
+  "key": "rewrite.natural/rw-en-143",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "B",
+  "note": "B drops the stock patience closer and reads more naturally."
+ },
+ {
+  "key": "rewrite.natural/rw-en-144",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": false,
+   "problems": [
+    "meaning_changed"
+   ]
+  },
+  "better": "A",
+  "note": "B drops 'fully' from fully remote."
+ },
+ {
+  "key": "rewrite.natural/rw-en-145",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "tie",
+  "note": "Practically identical."
+ },
+ {
+  "key": "rewrite.natural/rw-en-146",
+  "A": {
+   "acceptable": false,
+   "problems": [
+    "unnatural"
+   ]
+  },
+  "B": {
+   "acceptable": false,
+   "problems": [
+    "unnatural"
+   ]
+  },
+  "better": "tie",
+  "note": "Both mangle 'symphony of flavor' into an awkward phrase."
+ },
+ {
+  "key": "rewrite.natural/rw-en-147",
+  "A": {
+   "acceptable": false,
+   "problems": [
+    "unnatural"
+   ]
+  },
+  "B": {
+   "acceptable": false,
+   "problems": [
+    "unnatural"
+   ]
+  },
+  "better": "A",
+  "note": "Both open awkwardly; B's last sentence is clumsier."
+ },
+ {
+  "key": "rewrite.natural/rw-en-148",
+  "A": {
+   "acceptable": false,
+   "problems": [
+    "voice_lost"
+   ]
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "B",
+  "note": "A turns the closing exclamation flat; B keeps the human post almost unchanged."
+ },
+ {
+  "key": "rewrite.natural/rw-en-149",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "B",
+  "note": "B's 'stays up' is more natural than A's overpromising 'no downtime'."
+ },
+ {
+  "key": "rewrite.natural/rw-en-150",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": false,
+   "problems": [
+    "sounds_ai"
+   ]
+  },
+  "better": "A",
+  "note": "B keeps a long dash between clauses."
+ },
+ {
+  "key": "rewrite.natural/rw-en-151",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "B",
+  "note": "B keeps the writer's contractions and exclamation; both switch to 'neighbors'."
+ }
+]

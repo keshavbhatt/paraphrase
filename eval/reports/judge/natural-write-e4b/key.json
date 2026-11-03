@@ -1,0 +1,372 @@
+{
+ "tags": [
+  "wr-base-all",
+  "wr-natural-all"
+ ],
+ "labels": {
+  "compose.email/co-en-101": {
+   "A": "wr-base-all",
+   "B": "wr-natural-all"
+  },
+  "compose.email/co-en-104": {
+   "A": "wr-natural-all",
+   "B": "wr-base-all"
+  },
+  "compose.email/co-en-107": {
+   "A": "wr-natural-all",
+   "B": "wr-base-all"
+  },
+  "compose.email/co-en-108": {
+   "A": "wr-natural-all",
+   "B": "wr-base-all"
+  },
+  "compose.email/co-en-201": {
+   "A": "wr-natural-all",
+   "B": "wr-base-all"
+  },
+  "compose.email/co-hl-102": {
+   "A": "wr-natural-all",
+   "B": "wr-base-all"
+  },
+  "compose.email/co-hi-104": {
+   "A": "wr-natural-all",
+   "B": "wr-base-all"
+  },
+  "compose.email/co-hi-201": {
+   "A": "wr-base-all",
+   "B": "wr-natural-all"
+  },
+  "compose.message/co-en-103": {
+   "A": "wr-natural-all",
+   "B": "wr-base-all"
+  },
+  "compose.message/co-en-106": {
+   "A": "wr-natural-all",
+   "B": "wr-base-all"
+  },
+  "compose.message/co-en-109": {
+   "A": "wr-natural-all",
+   "B": "wr-base-all"
+  },
+  "compose.message/co-en-202": {
+   "A": "wr-natural-all",
+   "B": "wr-base-all"
+  },
+  "compose.message/co-hi-101": {
+   "A": "wr-base-all",
+   "B": "wr-natural-all"
+  },
+  "compose.message/co-hl-201": {
+   "A": "wr-base-all",
+   "B": "wr-natural-all"
+  },
+  "compose.post/co-en-102": {
+   "A": "wr-base-all",
+   "B": "wr-natural-all"
+  },
+  "compose.post/co-en-203": {
+   "A": "wr-natural-all",
+   "B": "wr-base-all"
+  },
+  "compose.post/co-hl-101": {
+   "A": "wr-natural-all",
+   "B": "wr-base-all"
+  },
+  "draft.email/dr-en-101": {
+   "A": "wr-natural-all",
+   "B": "wr-base-all"
+  },
+  "draft.email/dr-en-102": {
+   "A": "wr-natural-all",
+   "B": "wr-base-all"
+  },
+  "draft.email/dr-en-104": {
+   "A": "wr-natural-all",
+   "B": "wr-base-all"
+  },
+  "draft.email/dr-en-105": {
+   "A": "wr-base-all",
+   "B": "wr-natural-all"
+  },
+  "draft.email/dr-en-107": {
+   "A": "wr-natural-all",
+   "B": "wr-base-all"
+  },
+  "draft.email/dr-en-108": {
+   "A": "wr-natural-all",
+   "B": "wr-base-all"
+  },
+  "draft.email/dr-en-110": {
+   "A": "wr-base-all",
+   "B": "wr-natural-all"
+  },
+  "draft.email/dr-en-111": {
+   "A": "wr-natural-all",
+   "B": "wr-base-all"
+  },
+  "draft.email/dr-en-112": {
+   "A": "wr-natural-all",
+   "B": "wr-base-all"
+  },
+  "draft.email/dr-en-114": {
+   "A": "wr-natural-all",
+   "B": "wr-base-all"
+  },
+  "draft.email/dr-en-116": {
+   "A": "wr-base-all",
+   "B": "wr-natural-all"
+  },
+  "draft.email/dr-en-118": {
+   "A": "wr-natural-all",
+   "B": "wr-base-all"
+  },
+  "draft.email/dr-en-119": {
+   "A": "wr-base-all",
+   "B": "wr-natural-all"
+  },
+  "draft.email/dr-en-120": {
+   "A": "wr-base-all",
+   "B": "wr-natural-all"
+  },
+  "draft.email/dr-en-122": {
+   "A": "wr-base-all",
+   "B": "wr-natural-all"
+  },
+  "draft.email/dr-en-124": {
+   "A": "wr-base-all",
+   "B": "wr-natural-all"
+  },
+  "draft.email/dr-en-126": {
+   "A": "wr-natural-all",
+   "B": "wr-base-all"
+  },
+  "draft.email/dr-en-127": {
+   "A": "wr-natural-all",
+   "B": "wr-base-all"
+  },
+  "draft.email/dr-en-128": {
+   "A": "wr-base-all",
+   "B": "wr-natural-all"
+  },
+  "draft.email/dr-en-143": {
+   "A": "wr-natural-all",
+   "B": "wr-base-all"
+  },
+  "draft.email/dr-en-144": {
+   "A": "wr-natural-all",
+   "B": "wr-base-all"
+  },
+  "draft.email/dr-en-201": {
+   "A": "wr-natural-all",
+   "B": "wr-base-all"
+  },
+  "draft.email/dr-en-203": {
+   "A": "wr-base-all",
+   "B": "wr-natural-all"
+  },
+  "draft.email/dr-hl-102": {
+   "A": "wr-natural-all",
+   "B": "wr-base-all"
+  },
+  "draft.email/dr-hi-104": {
+   "A": "wr-base-all",
+   "B": "wr-natural-all"
+  },
+  "draft.email/dr-hi-109": {
+   "A": "wr-base-all",
+   "B": "wr-natural-all"
+  },
+  "draft.email/dr-hi-110": {
+   "A": "wr-natural-all",
+   "B": "wr-base-all"
+  },
+  "draft.email/dr-hl-205": {
+   "A": "wr-natural-all",
+   "B": "wr-base-all"
+  },
+  "draft.email/dr-hi-201": {
+   "A": "wr-natural-all",
+   "B": "wr-base-all"
+  },
+  "draft.chat/dr-en-103": {
+   "A": "wr-base-all",
+   "B": "wr-natural-all"
+  },
+  "draft.chat/dr-en-106": {
+   "A": "wr-natural-all",
+   "B": "wr-base-all"
+  },
+  "draft.chat/dr-en-109": {
+   "A": "wr-natural-all",
+   "B": "wr-base-all"
+  },
+  "draft.chat/dr-en-113": {
+   "A": "wr-natural-all",
+   "B": "wr-base-all"
+  },
+  "draft.chat/dr-en-115": {
+   "A": "wr-natural-all",
+   "B": "wr-base-all"
+  },
+  "draft.chat/dr-en-117": {
+   "A": "wr-natural-all",
+   "B": "wr-base-all"
+  },
+  "draft.chat/dr-en-121": {
+   "A": "wr-base-all",
+   "B": "wr-natural-all"
+  },
+  "draft.chat/dr-en-123": {
+   "A": "wr-natural-all",
+   "B": "wr-base-all"
+  },
+  "draft.chat/dr-en-125": {
+   "A": "wr-natural-all",
+   "B": "wr-base-all"
+  },
+  "draft.chat/dr-en-129": {
+   "A": "wr-base-all",
+   "B": "wr-natural-all"
+  },
+  "draft.chat/dr-en-130": {
+   "A": "wr-base-all",
+   "B": "wr-natural-all"
+  },
+  "draft.chat/dr-en-131": {
+   "A": "wr-natural-all",
+   "B": "wr-base-all"
+  },
+  "draft.chat/dr-en-132": {
+   "A": "wr-base-all",
+   "B": "wr-natural-all"
+  },
+  "draft.chat/dr-en-133": {
+   "A": "wr-base-all",
+   "B": "wr-natural-all"
+  },
+  "draft.chat/dr-en-134": {
+   "A": "wr-natural-all",
+   "B": "wr-base-all"
+  },
+  "draft.chat/dr-en-135": {
+   "A": "wr-natural-all",
+   "B": "wr-base-all"
+  },
+  "draft.chat/dr-en-136": {
+   "A": "wr-base-all",
+   "B": "wr-natural-all"
+  },
+  "draft.chat/dr-en-137": {
+   "A": "wr-natural-all",
+   "B": "wr-base-all"
+  },
+  "draft.chat/dr-en-138": {
+   "A": "wr-base-all",
+   "B": "wr-natural-all"
+  },
+  "draft.chat/dr-en-139": {
+   "A": "wr-natural-all",
+   "B": "wr-base-all"
+  },
+  "draft.chat/dr-en-140": {
+   "A": "wr-base-all",
+   "B": "wr-natural-all"
+  },
+  "draft.chat/dr-en-141": {
+   "A": "wr-natural-all",
+   "B": "wr-base-all"
+  },
+  "draft.chat/dr-en-142": {
+   "A": "wr-base-all",
+   "B": "wr-natural-all"
+  },
+  "draft.chat/dr-en-145": {
+   "A": "wr-base-all",
+   "B": "wr-natural-all"
+  },
+  "draft.chat/dr-en-202": {
+   "A": "wr-base-all",
+   "B": "wr-natural-all"
+  },
+  "draft.chat/dr-en-204": {
+   "A": "wr-base-all",
+   "B": "wr-natural-all"
+  },
+  "draft.chat/dr-en-205": {
+   "A": "wr-base-all",
+   "B": "wr-natural-all"
+  },
+  "draft.chat/dr-en-206": {
+   "A": "wr-base-all",
+   "B": "wr-natural-all"
+  },
+  "draft.chat/dr-en-207": {
+   "A": "wr-natural-all",
+   "B": "wr-base-all"
+  },
+  "draft.chat/dr-en-208": {
+   "A": "wr-base-all",
+   "B": "wr-natural-all"
+  },
+  "draft.chat/dr-hi-101": {
+   "A": "wr-natural-all",
+   "B": "wr-base-all"
+  },
+  "draft.chat/dr-hl-101": {
+   "A": "wr-base-all",
+   "B": "wr-natural-all"
+  },
+  "draft.chat/dr-hi-105": {
+   "A": "wr-base-all",
+   "B": "wr-natural-all"
+  },
+  "draft.chat/dr-hi-106": {
+   "A": "wr-base-all",
+   "B": "wr-natural-all"
+  },
+  "draft.chat/dr-hi-107": {
+   "A": "wr-base-all",
+   "B": "wr-natural-all"
+  },
+  "draft.chat/dr-hl-203": {
+   "A": "wr-natural-all",
+   "B": "wr-base-all"
+  },
+  "draft.chat/dr-hi-108": {
+   "A": "wr-natural-all",
+   "B": "wr-base-all"
+  },
+  "draft.chat/dr-hl-204": {
+   "A": "wr-base-all",
+   "B": "wr-natural-all"
+  },
+  "draft.chat/dr-hi-111": {
+   "A": "wr-base-all",
+   "B": "wr-natural-all"
+  },
+  "draft.chat/dr-hi-112": {
+   "A": "wr-natural-all",
+   "B": "wr-base-all"
+  },
+  "draft.chat/dr-hl-206": {
+   "A": "wr-natural-all",
+   "B": "wr-base-all"
+  },
+  "draft.chat/dr-hl-207": {
+   "A": "wr-base-all",
+   "B": "wr-natural-all"
+  },
+  "draft.chat/dr-hl-201": {
+   "A": "wr-base-all",
+   "B": "wr-natural-all"
+  },
+  "draft.chat/dr-hl-202": {
+   "A": "wr-base-all",
+   "B": "wr-natural-all"
+  },
+  "draft.chat/dr-hi-202": {
+   "A": "wr-natural-all",
+   "B": "wr-base-all"
+  }
+ }
+}

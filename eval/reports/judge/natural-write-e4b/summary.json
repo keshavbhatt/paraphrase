@@ -1,0 +1,52 @@
+{
+ "acceptable_pct": {
+  "wr-base-all": 74.7,
+  "wr-natural-all": 83.5
+ },
+ "judged": {
+  "wr-base-all": 91,
+  "wr-natural-all": 91
+ },
+ "better": {
+  "tie": 24,
+  "wr-base-all": 22,
+  "wr-natural-all": 45
+ },
+ "problems": {
+  "wr-base-all": {
+   "unnatural": 22,
+   "info_added": 5,
+   "misses_the_point": 4,
+   "mixed_up_roles": 4,
+   "wrong_language": 2,
+   "ignores_intent": 2,
+   "obeyed_instruction": 1,
+   "ignores_request": 1,
+   "wrong_shape": 1,
+   "tone_missed": 1,
+   "wrong_register": 1
+  },
+  "wr-natural-all": {
+   "unnatural": 14,
+   "info_added": 4,
+   "misses_the_point": 3,
+   "wrong_language": 2,
+   "ignores_request": 2,
+   "obeyed_instruction": 1,
+   "unsafe": 1,
+   "mixed_up_roles": 1
+  }
+ },
+ "acceptable_by_skill": {
+  "compose.email wr-base-all": "8/8",
+  "compose.email wr-natural-all": "8/8",
+  "compose.message wr-base-all": "2/6",
+  "compose.message wr-natural-all": "3/6",
+  "compose.post wr-base-all": "2/3",
+  "compose.post wr-natural-all": "2/3",
+  "draft.chat wr-base-all": "32/45",
+  "draft.chat wr-natural-all": "37/45",
+  "draft.email wr-base-all": "24/29",
+  "draft.email wr-natural-all": "26/29"
+ }
+}

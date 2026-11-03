@@ -1,0 +1,35 @@
+{
+ "acceptable_pct": {
+  "nat-c3-all": 69.2,
+  "nat-c4-all": 73.1
+ },
+ "judged": {
+  "nat-c3-all": 52,
+  "nat-c4-all": 52
+ },
+ "better": {
+  "nat-c3-all": 19,
+  "nat-c4-all": 19,
+  "tie": 14
+ },
+ "problems": {
+  "nat-c3-all": {
+   "unnatural": 11,
+   "sounds_ai": 7,
+   "meaning_changed": 6,
+   "voice_lost": 3,
+   "fact_changed": 1
+  },
+  "nat-c4-all": {
+   "sounds_ai": 7,
+   "unnatural": 6,
+   "voice_lost": 6,
+   "meaning_changed": 2,
+   "wrong_language": 1
+  }
+ },
+ "acceptable_by_skill": {
+  "rewrite.natural nat-c3-all": "36/52",
+  "rewrite.natural nat-c4-all": "38/52"
+ }
+}

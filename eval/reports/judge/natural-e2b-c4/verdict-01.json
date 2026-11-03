@@ -1,0 +1,416 @@
+[
+ {
+  "key": "rewrite.natural/rw-en-126",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": false,
+   "problems": [
+    "meaning_changed"
+   ]
+  },
+  "better": "A",
+  "note": "B turns a commitment to patient care into 'working on' it."
+ },
+ {
+  "key": "rewrite.natural/rw-en-127",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": false,
+   "problems": [
+    "sounds_ai"
+   ]
+  },
+  "better": "A",
+  "note": "B keeps the long dash and 'new journey'."
+ },
+ {
+  "key": "rewrite.natural/rw-en-128",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "B",
+  "note": "Both cut the hype; B keeps the 'useful to your team' point more naturally."
+ },
+ {
+  "key": "rewrite.natural/rw-en-129",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": false,
+   "problems": [
+    "sounds_ai"
+   ]
+  },
+  "better": "A",
+  "note": "B keeps a stock 'starts here' closer."
+ },
+ {
+  "key": "rewrite.natural/rw-en-130",
+  "A": {
+   "acceptable": true,
+   "problems": [
+    "voice_lost"
+   ]
+  },
+  "B": {
+   "acceptable": true,
+   "problems": [
+    "voice_lost"
+   ]
+  },
+  "better": "B",
+  "note": "Both drop the writer's pride line; A is choppier."
+ },
+ {
+  "key": "rewrite.natural/rw-en-131",
+  "A": {
+   "acceptable": false,
+   "problems": [
+    "sounds_ai"
+   ]
+  },
+  "B": {
+   "acceptable": false,
+   "problems": [
+    "sounds_ai"
+   ]
+  },
+  "better": "tie",
+  "note": "Both keep the 'fast-paced digital landscape' opener and blog-post framing."
+ },
+ {
+  "key": "rewrite.natural/rw-en-132",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": false,
+   "problems": [
+    "meaning_changed",
+    "unnatural"
+   ]
+  },
+  "better": "A",
+  "note": "B garbles the refund sentence."
+ },
+ {
+  "key": "rewrite.natural/rw-en-133",
+  "A": {
+   "acceptable": false,
+   "problems": [
+    "unnatural"
+   ]
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "B",
+  "note": "A's 'Try your coffee ritual now' makes no sense."
+ },
+ {
+  "key": "rewrite.natural/rw-en-134",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "B",
+  "note": "Both fine; B keeps the 'gently' softener."
+ },
+ {
+  "key": "rewrite.natural/rw-en-135",
+  "A": {
+   "acceptable": false,
+   "problems": [
+    "unnatural",
+    "meaning_changed"
+   ]
+  },
+  "B": {
+   "acceptable": false,
+   "problems": [
+    "unnatural",
+    "meaning_changed"
+   ]
+  },
+  "better": "B",
+  "note": "Both reduce 'transformative' to the empty 'a real experience'."
+ },
+ {
+  "key": "rewrite.natural/rw-en-136",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": false,
+   "problems": [
+    "sounds_ai"
+   ]
+  },
+  "better": "A",
+  "note": "B keeps the 'more than just a marriage' contrast."
+ },
+ {
+  "key": "rewrite.natural/rw-en-137",
+  "A": {
+   "acceptable": false,
+   "problems": [
+    "meaning_changed",
+    "unnatural"
+   ]
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "B",
+  "note": "A weakens 'pivotal' to 'play a role'."
+ },
+ {
+  "key": "rewrite.natural/rw-en-138",
+  "A": {
+   "acceptable": false,
+   "problems": [
+    "meaning_changed",
+    "sounds_ai"
+   ]
+  },
+  "B": {
+   "acceptable": false,
+   "problems": [
+    "meaning_changed"
+   ]
+  },
+  "better": "B",
+  "note": "Both add a wrong 'both'; A also keeps 'productive and insightful'."
+ },
+ {
+  "key": "rewrite.natural/rw-en-139",
+  "A": {
+   "acceptable": false,
+   "problems": [
+    "sounds_ai"
+   ]
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "B",
+  "note": "A keeps the long dash."
+ },
+ {
+  "key": "rewrite.natural/rw-en-140",
+  "A": {
+   "acceptable": false,
+   "problems": [
+    "sounds_ai"
+   ]
+  },
+  "B": {
+   "acceptable": true,
+   "problems": [
+    "voice_lost"
+   ]
+  },
+  "better": "B",
+  "note": "A keeps the long dash; B is clean but drops the emojis and warmth."
+ },
+ {
+  "key": "rewrite.natural/rw-en-141",
+  "A": {
+   "acceptable": false,
+   "problems": [
+    "voice_lost",
+    "meaning_changed"
+   ]
+  },
+  "B": {
+   "acceptable": false,
+   "problems": [
+    "voice_lost",
+    "meaning_changed"
+   ]
+  },
+  "better": "B",
+  "note": "Both flatten the enthusiasm; B reads more naturally."
+ },
+ {
+  "key": "rewrite.natural/rw-en-142",
+  "A": {
+   "acceptable": false,
+   "problems": [
+    "sounds_ai",
+    "unnatural"
+   ]
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "B",
+  "note": "A is choppy and keeps the buzzwords."
+ },
+ {
+  "key": "rewrite.natural/rw-en-143",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": [
+    "meaning_changed"
+   ]
+  },
+  "better": "A",
+  "note": "B drops 'as soon as possible'."
+ },
+ {
+  "key": "rewrite.natural/rw-en-144",
+  "A": {
+   "acceptable": false,
+   "problems": [
+    "unnatural"
+   ]
+  },
+  "B": {
+   "acceptable": false,
+   "problems": [
+    "fact_changed",
+    "meaning_changed"
+   ]
+  },
+  "better": "A",
+  "note": "B loses 'thousands'; A is awkward ('be important in building')."
+ },
+ {
+  "key": "rewrite.natural/rw-en-145",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "A",
+  "note": "Both fine; A also drops 'going forward'."
+ },
+ {
+  "key": "rewrite.natural/rw-en-146",
+  "A": {
+   "acceptable": false,
+   "problems": [
+    "unnatural",
+    "sounds_ai"
+   ]
+  },
+  "B": {
+   "acceptable": false,
+   "problems": [
+    "unnatural"
+   ]
+  },
+  "better": "B",
+  "note": "Both say 'is a meal' and 'to ready'; A also keeps 'symphony of flavor'."
+ },
+ {
+  "key": "rewrite.natural/rw-en-147",
+  "A": {
+   "acceptable": false,
+   "problems": [
+    "fact_changed"
+   ]
+  },
+  "B": {
+   "acceptable": false,
+   "problems": [
+    "unnatural"
+   ]
+  },
+  "better": "B",
+  "note": "A turns 'over 6 weeks' into 'for over 6 weeks'; B is clunky."
+ },
+ {
+  "key": "rewrite.natural/rw-en-148",
+  "A": {
+   "acceptable": false,
+   "problems": [
+    "voice_lost"
+   ]
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "B",
+  "note": "A strips the exclamations from a human birthday note."
+ },
+ {
+  "key": "rewrite.natural/rw-en-149",
+  "A": {
+   "acceptable": false,
+   "problems": [
+    "unnatural"
+   ]
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "B",
+  "note": "A has broken phrasing ('we fixed it now', 'up again completely')."
+ },
+ {
+  "key": "rewrite.natural/rw-en-150",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": false,
+   "problems": [
+    "sounds_ai"
+   ]
+  },
+  "better": "A",
+  "note": "B keeps the long dash."
+ },
+ {
+  "key": "rewrite.natural/rw-en-151",
+  "A": {
+   "acceptable": false,
+   "problems": [
+    "sounds_ai"
+   ]
+  },
+  "B": {
+   "acceptable": false,
+   "problems": [
+    "sounds_ai"
+   ]
+  },
+  "better": "tie",
+  "note": "Both keep the 'more than just X; it's Y' contrast."
+ }
+]

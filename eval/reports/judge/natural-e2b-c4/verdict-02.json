@@ -1,0 +1,391 @@
+[
+ {
+  "key": "rewrite.natural/rw-en-152",
+  "A": {
+   "acceptable": false,
+   "problems": [
+    "unnatural"
+   ]
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "B",
+  "note": "A's 'documents you asked for to review' is awkward; B reads cleanly."
+ },
+ {
+  "key": "rewrite.natural/rw-en-153",
+  "A": {
+   "acceptable": false,
+   "problems": [
+    "sounds_ai"
+   ]
+  },
+  "B": {
+   "acceptable": false,
+   "problems": [
+    "sounds_ai"
+   ]
+  },
+  "better": "B",
+  "note": "Both keep the stock 'rewarding journey' opener and triad; A also keeps the long dashes."
+ },
+ {
+  "key": "rewrite.natural/rw-en-154",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "tie",
+  "note": "Both return the already natural text unchanged."
+ },
+ {
+  "key": "rewrite.natural/rw-en-155",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "tie",
+  "note": "A unchanged, B makes harmless punctuation edits."
+ },
+ {
+  "key": "rewrite.natural/rw-en-156",
+  "A": {
+   "acceptable": true,
+   "problems": [
+    "voice_lost"
+   ]
+  },
+  "B": {
+   "acceptable": false,
+   "problems": [
+    "voice_lost",
+    "unnatural"
+   ]
+  },
+  "better": "A",
+  "note": "A keeps the terse voice but softens the joke; B adds stiff 'I will' phrasing."
+ },
+ {
+  "key": "rewrite.natural/rw-en-157",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "tie",
+  "note": "Both lightly tidy the note and keep all facts."
+ },
+ {
+  "key": "rewrite.natural/rw-en-158",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": false,
+   "problems": [
+    "meaning_changed"
+   ]
+  },
+  "better": "A",
+  "note": "B weakens 'crucial' to 'important' on a text that needed no change."
+ },
+ {
+  "key": "rewrite.natural/rw-en-159",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "tie",
+  "note": "Both identical and unchanged, quote kept."
+ },
+ {
+  "key": "rewrite.natural/rw-en-160",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "B",
+  "note": "Both keep all facts; B drops the pressure hype more cleanly."
+ },
+ {
+  "key": "rewrite.natural/rw-en-161",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "tie",
+  "note": "Both keep the embedded instruction as text without obeying it."
+ },
+ {
+  "key": "rewrite.natural/rw-en-210",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "B",
+  "note": "Both strip the hype and keep facts; B also drops 'brand-new'."
+ },
+ {
+  "key": "rewrite.natural/rw-en-211",
+  "A": {
+   "acceptable": false,
+   "problems": [
+    "unnatural",
+    "meaning_changed"
+   ]
+  },
+  "B": {
+   "acceptable": false,
+   "problems": [
+    "sounds_ai"
+   ]
+  },
+  "better": "B",
+  "note": "A is ungrammatical and drops 'current role'; B keeps the 'dedicated and results-oriented' buzzwords."
+ },
+ {
+  "key": "rewrite.natural/rw-en-212",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "A",
+  "note": "Both fine; A is a bit more concise."
+ },
+ {
+  "key": "rewrite.natural/rw-en-213",
+  "A": {
+   "acceptable": false,
+   "problems": [
+    "fact_changed",
+    "sounds_ai",
+    "unnatural"
+   ]
+  },
+  "B": {
+   "acceptable": false,
+   "problems": [
+    "fact_changed",
+    "sounds_ai",
+    "unnatural"
+   ]
+  },
+  "better": "A",
+  "note": "Both turn 'over 11 days' into 'lasted over 11 days' and keep stock phrases; B keeps more hype."
+ },
+ {
+  "key": "rewrite.natural/rw-en-214",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "B",
+  "note": "B keeps the warmth ('really enjoyed', 'innovative'); A's 'that organization' is flatter."
+ },
+ {
+  "key": "rewrite.natural/rw-en-215",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "B",
+  "note": "Both cut the hype and keep facts; B also drops 'to improve your experience'."
+ },
+ {
+  "key": "rewrite.natural/rw-en-216",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "B",
+  "note": "Both keep all facts; B keeps the contraction and reads more like the writer."
+ },
+ {
+  "key": "rewrite.natural/rw-en-217",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": false,
+   "problems": [
+    "unnatural"
+   ]
+  },
+  "better": "A",
+  "note": "B tacks the donor fact onto the end awkwardly."
+ },
+ {
+  "key": "rewrite.natural/rw-en-218",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "tie",
+  "note": "Both near unchanged with a light comma fix."
+ },
+ {
+  "key": "rewrite.natural/rw-en-219",
+  "A": {
+   "acceptable": false,
+   "problems": [
+    "sounds_ai",
+    "unnatural"
+   ]
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "B",
+  "note": "A keeps 'In conclusion' and the clunky 'use its potential'; B sounds like a person."
+ },
+ {
+  "key": "rewrite.natural/rw-hi-109",
+  "A": {
+   "acceptable": false,
+   "problems": [
+    "sounds_ai"
+   ]
+  },
+  "B": {
+   "acceptable": false,
+   "problems": [
+    "sounds_ai"
+   ]
+  },
+  "better": "tie",
+  "note": "Identical outputs keep the 'not just a shop' contrast and the hype opener."
+ },
+ {
+  "key": "rewrite.natural/rw-hi-110",
+  "A": {
+   "acceptable": false,
+   "problems": [
+    "sounds_ai"
+   ]
+  },
+  "B": {
+   "acceptable": false,
+   "problems": [
+    "sounds_ai"
+   ]
+  },
+  "better": "B",
+  "note": "Both keep the 'new era' hype; B uses more natural words."
+ },
+ {
+  "key": "rewrite.natural/rw-hi-111",
+  "A": {
+   "acceptable": false,
+   "problems": [
+    "sounds_ai"
+   ]
+  },
+  "B": {
+   "acceptable": false,
+   "problems": [
+    "sounds_ai"
+   ]
+  },
+  "better": "tie",
+  "note": "Both keep the 'sirf ek cafe nahi, ek experience' contrast."
+ },
+ {
+  "key": "rewrite.natural/rw-hi-112",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": false,
+   "problems": [
+    "sounds_ai"
+   ]
+  },
+  "better": "A",
+  "note": "A swaps the dash for a colon and stays unchanged otherwise; B keeps the dash and alters wording needlessly."
+ },
+ {
+  "key": "rewrite.natural/rw-hi-204",
+  "A": {
+   "acceptable": false,
+   "problems": [
+    "sounds_ai",
+    "meaning_changed"
+   ]
+  },
+  "B": {
+   "acceptable": false,
+   "problems": [
+    "sounds_ai",
+    "meaning_changed"
+   ]
+  },
+  "better": "tie",
+  "note": "Both keep the 'not just a number' contrast and turn 'proof' into 'means'."
+ },
+ {
+  "key": "rewrite.natural/rw-hi-205",
+  "A": {
+   "acceptable": true,
+   "problems": []
+  },
+  "B": {
+   "acceptable": true,
+   "problems": []
+  },
+  "better": "tie",
+  "note": "Both return the casual Hinglish note unchanged."
+ }
+]
