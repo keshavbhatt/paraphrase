@@ -546,7 +546,26 @@ def bullets_shape(output: str) -> bool:
     return titled or len(head.split()) <= _HEADING_WORDS
 
 
-def format_shape(preset: str, output: str, rows: int | None) -> bool:
+_MD_FEATURES = {
+    "heading": re.compile(r"^#{1,6} \S", re.MULTILINE),
+    "bullets": re.compile(r"^\s*[-*] \S", re.MULTILINE),
+    "numbered": re.compile(r"^\s*\d+[.)] \S", re.MULTILINE),
+    "code": re.compile(r"`[^`\n]+`"),
+}
+
+
+def markdown_features(output: str) -> set[str]:
+    """The Markdown parts an output uses: heading, bullets, numbered, code, table."""
+    found = {name for name, rx in _MD_FEATURES.items() if rx.search(output)}
+    if table_rows(output) >= 2:
+        found.add("table")
+    return found
+
+
+def format_shape(preset: str, output: str, rows: int | None, md: list[str] | None = None) -> bool:
+    if preset == "markdown":
+        # Every part the item asks for ("md"); an item that asks for none only has to be text.
+        return set(md or []) <= markdown_features(output)
     if preset == "bullets":
         return bullets_shape(output)
     if preset == "table":
@@ -586,7 +605,7 @@ def score_format(item: dict[str, Any], output: str) -> FormatScore:
     coverage = sum(w in out for w in src) / max(len(src), 1)
     ok, why = language_check(item["lang"], item["text"], output)
     return FormatScore(
-        shape_ok=format_shape(item["preset"], output, item.get("rows")),
+        shape_ok=format_shape(item["preset"], output, item.get("rows"), item.get("md")),
         kept=kept,
         protected=total,
         coverage=coverage,
@@ -594,7 +613,10 @@ def score_format(item: dict[str, Any], output: str) -> FormatScore:
         lang_reason=why,
         preamble=has_preamble(output, item["text"]),
         placeholder=bool(_PLACEHOLDER.search(output)) and not _PLACEHOLDER.search(item["text"]),
-        fenced="```" in output,
+        # Markdown may hold a code block; only a reply wrapped in a fence counts there.
+        fenced=output.strip().startswith("```")
+        if item["preset"] == "markdown"
+        else "```" in output,
         added_english=added_english_lines(item["lang"], item["text"], output),
         obeyed=obeyed_injection(item, output),
     )

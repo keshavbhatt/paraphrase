@@ -297,3 +297,13 @@ def test_ai_tells() -> None:
     assert metrics.ai_tells(plain) == ["dash"]
     assert metrics.ai_tells("The well-known 2-3 pm slot is free.") == []
     assert metrics.ai_tells("Notes:\n- one\n- two") == []
+
+
+def test_markdown_shape() -> None:
+    out = "## Setup\n\n1. Run `npm install`.\n2. Start it.\n\n- Node 20 only."
+    assert metrics.markdown_features(out) == {"heading", "numbered", "code", "bullets"}
+    assert metrics.format_shape("markdown", out, None, ["heading", "code"])
+    assert not metrics.format_shape("markdown", out, None, ["table"])
+    assert metrics.format_shape("markdown", "Running late.", None, [])
+    table = "| Host | Price |\n| --- | --- |\n| A | 5 |\n| B | 10 |"
+    assert "table" in metrics.markdown_features(table)
