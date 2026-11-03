@@ -26,6 +26,9 @@ Newest first. One entry per working session.
   the parser, the rule and that the project version has notes.
 - Fixed on the way: About listed "No model is installed yet." under the installed models after
   a reload while the page was open (a layout counts lines it has not shown yet as empty).
+- Markdown format shipped (format revision 8, DOCS/models.md).
+- Release 0.2.0 prepared (owner: release once Markdown is done): project version, CHANGELOG
+  dated 2026-11-04, metainfo release; all checks and the smoke run pass. Tag `v0.2.0` for stable.
 - The Qt SDK snap refreshed (51 to 57) and left objects built against both: tst_popup crashed
   in QList until a clean build (`make clean && make build`).
 

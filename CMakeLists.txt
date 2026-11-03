@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.25)
 
 project(paraphrase
-    VERSION 0.1.0
+    VERSION 0.2.0
     DESCRIPTION "Private, offline writing assistant"
     HOMEPAGE_URL "https://github.com/keshavbhatt/paraphrase"
     LANGUAGES C CXX

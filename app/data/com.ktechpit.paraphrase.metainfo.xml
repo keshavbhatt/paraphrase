@@ -128,6 +128,17 @@
   <content_rating type="oars-1.1"/>
 
   <releases>
+    <release version="0.2.0" date="2026-11-04" type="stable">
+      <description>
+        <p>Make AI-sounding text read like you wrote it, lay notes out as Markdown, and see what changed in each version.</p>
+        <ul>
+          <li>A Natural tone in Change tone: it rewrites text the way a person would write it, without the hype, stock phrases and long dashes of AI writing, and keeps every fact. Write and Full reply can use it too</li>
+          <li>Markdown in Format: headings, steps, lists, code marks and tables, ready to paste into GitHub, Notion or Obsidian</li>
+          <li>What's new: after an update, the new version's notes open once over the window; pick any version to read its notes, or open them from Settings, About</li>
+          <li>Settings, About links to the product page, the source code, donations and more apps</li>
+        </ul>
+      </description>
+    </release>
     <release version="0.1.0" date="2026-10-29" type="stable">
       <description>
         <p>The first version: a private AI writing assistant that runs on your own computer.</p>
