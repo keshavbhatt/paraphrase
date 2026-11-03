@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Paraphrase mock: Natural tone</title><link rel="stylesheet" href="mock.css"><script src="mock.js"></script>
+<style>
+  /* The Tone menu as menus.html draws it. */
+  .menu { position: absolute; background: var(--elevated); border: 1px solid var(--border); border-radius: 8px; padding: 4px; box-shadow: var(--shadow); min-width: 220px; }
+  .menu .it { display: flex; align-items: center; gap: 10px; min-height: 32px; padding: 0 14px 0 10px; border-radius: 6px; color: var(--text); white-space: nowrap; }
+  .menu .it.sel { background: var(--hover); }
+  .menu .it > .ic { width: 16px; height: 16px; color: var(--muted); }
+  .menu .it.sel > .ic { color: var(--accent); }
+  .mail { padding: 16px 22px; font: 14px/1.55 sans-serif; display: flex; flex-direction: column; gap: 8px; }
+  .mail .field { border-bottom: 1px solid #E2E2E0; padding-bottom: 6px; color: #777; }
+</style></head>
+<body>
+<div class="desk" style="min-height: 820px">
+  <div class="other" style="left: 40px; top: 30px; width: 700px; height: 640px">
+    <div class="bar" style="background: #FFFFFF">Write: Online booking - Thunderbird</div>
+    <div class="mail">
+      <div class="field">To: Patients list</div>
+      <div class="field">Subject: Online booking</div>
+      <div style="margin-top: 6px"><mark>Exciting news! We're thrilled to announce that our new online booking system is now live: a pivotal step in our ongoing commitment to seamless patient care. It's not just about convenience; it's about putting you first. Book, reschedule, and cancel appointments in seconds, any time, from any device. Phone lines remain open Monday to Friday, 8:00 to 18:00. We can't wait for you to try it!</mark></div>
+    </div>
+  </div>
+
+  <div class="popup" style="left: 420px; top: 80px">
+    <div class="phead">
+      <a class="btn flat" href="popup-actions.html"><svg class="ic s"><use href="#i-left"/></svg>Actions</a>
+      <b style="font-size: 14px">Change tone</b>
+      <span class="grow"></span>
+      <span class="private"><svg class="ic s"><use href="#i-lock"/></svg>On this device</span>
+      <button class="btn flat icon" aria-label="Close (Esc)"><svg class="ic s"><use href="#i-x"/></svg></button>
+    </div>
+    <div class="pbody">
+      <div class="row wrap" role="group" aria-label="Tone">
+        <button class="tone on" aria-pressed="true">Natural</button>
+        <button class="tone">Professional</button>
+        <button class="tone">Casual</button>
+        <button class="tone">Polite</button>
+        <button class="tone">Friendly</button>
+        <button class="tone">Confident</button>
+        <button class="tone">Concise</button>
+        <button class="tone">Elaborate</button>
+        <button class="tone">Social</button>
+        <button class="tone">Emojify</button>
+      </div>
+      <div class="stack" style="gap: 6px">
+        <span class="cap">Your text</span>
+        <div class="source" style="font-size: 14px; max-height: 120px; overflow: auto">Exciting news! We're thrilled to announce that our new online booking system is now live: a pivotal step in our ongoing commitment to seamless patient care. It's not just about convenience; it's about putting you first. Book, reschedule, and cancel appointments in seconds, any time, from any device. Phone lines remain open Monday to Friday, 8:00 to 18:00. We can't wait for you to try it!</div>
+      </div>
+      <div class="stack" style="gap: 6px">
+        <span class="cap">Natural</span>
+        <div class="result" aria-live="polite">Our new online booking system is live. You can now book, reschedule or cancel an appointment yourself at any time, from your phone or computer. If you'd rather call, the phone lines are still open Monday to Friday, 8:00 to 18:00.</div>
+      </div>
+      <div class="row wrap small">
+        <span class="row" style="gap: 5px; color: var(--success)"><svg class="ic s"><use href="#i-check"/></svg>Kept: Monday to Friday, 8:00, 18:00</span>
+        <span class="muted">·</span><span>66 to 41 words</span>
+        <span class="muted">·</span><span>English</span>
+      </div>
+    </div>
+    <div class="pfoot">
+      <button class="btn big primary">Replace</button>
+      <button class="btn big"><svg class="ic s"><use href="#i-copy"/></svg>Copy</button>
+      <span class="grow"></span>
+      <span class="small muted" style="text-align: right; line-height: 1.35">Written by<br>Gemma 4 E4B</span>
+    </div>
+  </div>
+
+  <!-- The Tone menu in the main window, Natural first with its person icon. -->
+  <div class="menu" role="menu" aria-label="Tone" style="left: 900px; top: 80px">
+    <div class="it sel"><svg class="ic"><use href="#i-user-round"/></svg>Natural</div>
+    <div class="it"><svg class="ic"><use href="#i-briefcase"/></svg>Professional</div>
+    <div class="it"><svg class="ic"><use href="#i-coffee"/></svg>Casual</div>
+    <div class="it"><svg class="ic"><use href="#i-hand-heart"/></svg>Polite</div>
+    <div class="it"><svg class="ic"><use href="#i-smile"/></svg>Friendly</div>
+    <div class="it"><svg class="ic"><use href="#i-badge-check"/></svg>Confident</div>
+    <div class="it"><svg class="ic"><use href="#i-shrink"/></svg>Concise</div>
+    <div class="it"><svg class="ic"><use href="#i-enlarge"/></svg>Elaborate</div>
+    <div class="it"><svg class="ic"><use href="#i-megaphone"/></svg>Social</div>
+    <div class="it"><svg class="ic"><use href="#i-smile-plus"/></svg>Emojify</div>
+  </div>
+
+  <span class="pin" style="left: 410px; top: 128px">1</span>
+  <span class="pin" style="left: 410px; top: 330px">2</span>
+  <span class="pin" style="left: 410px; top: 520px">3</span>
+  <span class="pin" style="left: 890px; top: 70px">4</span>
+</div>
+<section class="notes"><h2>Notes</h2><ol>
+  <li><b>Natural</b> is a new tone in Change tone. It rewrites text so it reads as if a person wrote it, and keeps every fact, name, number and date. It drops the habits of AI writing: openers and closers that cheer ("Exciting news!", "We can't wait"), "not just X, it's Y" contrasts, inflated words ("pivotal", "seamless", "commitment to"), lists of three by habit, dashes everywhere and one-line dramatic endings. The habits come from Wikipedia's "Signs of AI writing" and blader/humanizer (MIT), in a short prompt of our own.</li>
+  <li><b>First in the list</b>, in the popup's tone buttons and in the Tone menu: it keeps the writer's own voice, so it is the tone most texts can use. The other tones keep their order.</li>
+  <li><b>What changed</b> shows the length, as for Concise and Elaborate, because Natural usually comes out shorter ("66 to 41 words"); the facts kept are checked as for every tone. Replace and Copy as for every result.</li>
+  <li><b>The icon</b> is a person (Lucide user-round). The Tone pickers in Write and Full reply list the same tones, so Natural shows there too, with the same icon: a draft written plainly, the way a person would write it. The eval covers it in Change tone, Write and Full reply.</li>
+  <li><b>Wording.</b> The app says "Natural" and nothing about AI detectors: the tone makes text read better, it does not promise to hide where text came from. It runs on the quality model, like the other tones; Hindi and Hinglish text stays in its language and script.</li>
+</ol></section>
+</body></html>
