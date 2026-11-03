@@ -11,6 +11,7 @@
 #include "ui/common/menu_icons.h"
 #include "ui/common/toggle_switch.h"
 #include "ui/core/preferences.h"
+#include "ui/main/whats_new_dialog.h"
 #include "ui/settings/settings_window.h"
 
 #include <QAbstractButton>
@@ -483,6 +484,14 @@ private Q_SLOTS:
                 QVERIFY(quality->view()->window()->grab().save(
                     dir + u"/settings-combo-%1.png"_s.arg(QLatin1StringView(theme))));
                 quality->hidePopup();
+                // About with What's new and its links, then the dialog itself (whats-new.html).
+                w.showPage(SettingsWindow::About);
+                QTest::qWait(50);
+                QVERIFY(w.grab().save(dir + u"/settings-about-%1.png"_s.arg(QLatin1StringView(theme))));
+                paraphrase::app::WhatsNewDialog notes(u"0.1.0"_s, &w);
+                notes.show();
+                QTest::qWait(50);
+                QVERIFY(notes.grab().save(dir + u"/whats-new-%1.png"_s.arg(QLatin1StringView(theme))));
             }
             m_daemon.stop();
             QVERIFY(m_daemon.start({u"fast-model"_s}, 32, true));

@@ -1,12 +1,16 @@
 #include "shell/app_flow.h"
 
 #include "daemon_client.h"
+#include "ui/core/changelog.h"
 #include "ui/main/main_window.h"
+#include "ui/main/whats_new_dialog.h"
 #include "ui/models/model_info.h"
 #include "ui/settings/settings_window.h"
 #include "ui/setup/setup_window.h"
 
+#include <QApplication>
 #include <QDBusMessage>
+#include <QSettings>
 #include <QTimer>
 
 #include <algorithm>
@@ -14,6 +18,16 @@
 using namespace Qt::StringLiterals;
 
 namespace paraphrase::app {
+namespace {
+
+const QString kSeenVersion = u"whatsNew/seenVersion"_s; ///< the last version whose notes were shown
+
+QString runningVersion()
+{
+    return releaseVersion(QApplication::applicationVersion());
+}
+
+} // namespace
 
 AppFlow::AppFlow(client::DaemonClient& client, QObject* parent)
     : QObject(parent)
@@ -45,6 +59,8 @@ bool AppFlow::hasModel()
 
 void AppFlow::showSetup()
 {
+    // A new install: setup shows what Paraphrase does, so these notes count as seen.
+    QSettings().setValue(kSeenVersion, runningVersion());
     m_setup = std::make_unique<SetupWindow>(m_client);
     m_setup->setDesktopSupport(m_support);
     connect(m_setup.get(), &SetupWindow::finished, this, [this] {
@@ -99,6 +115,29 @@ void AppFlow::showMain()
     main.show();
     main.raise();
     main.activateWindow();
+    maybeShowWhatsNew();
+}
+
+void AppFlow::maybeShowWhatsNew()
+{
+    // Once per version, the first time the window opens after an update (whats-new.html,
+    // note 1): never over the popup or in the tray at login, which do not come here. The
+    // window only opens once a model is installed, so the app was used before.
+    if (m_whatsNewChecked) {
+        return;
+    }
+    m_whatsNewChecked = true;
+    const QString running = runningVersion();
+    const QString seen = QSettings().value(kSeenVersion).toString();
+    if (!shouldShowWhatsNew(seen, running, true, bundledChangelog())) {
+        return;
+    }
+    QSettings().setValue(kSeenVersion, running); // when shown, so a crash cannot bring it back
+    QTimer::singleShot(0, m_main.get(), [this, running] {
+        auto* dialog = new WhatsNewDialog(running, m_main.get());
+        dialog->setAttribute(Qt::WA_DeleteOnClose);
+        dialog->open();
+    });
 }
 
 void AppFlow::setGlobalShortcut(bool available)

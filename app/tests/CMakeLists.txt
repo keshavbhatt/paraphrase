@@ -24,6 +24,10 @@ foreach(test tst_main_window tst_setup_window tst_settings_window tst_popup)
         app_daemon.h)
 endforeach()
 
+# What's new: the changelog parser, when it opens on its own, the dialog, and notes for this version.
+paraphrase_add_test(tst_changelog tst_changelog.cpp paraphrase_ui)
+target_compile_definitions(tst_changelog PRIVATE PARAPHRASE_PROJECT_VERSION="${PROJECT_VERSION}")
+
 # The facts a rewrite must keep, checked like the eval's protected tokens.
 paraphrase_add_test(tst_facts_check tst_facts_check.cpp paraphrase_ui)
 

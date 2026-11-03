@@ -102,12 +102,14 @@ add_library(paraphrase_ui STATIC
     src/ui/settings/installed_models_table.cpp
     src/ui/core/app_names.cpp
     src/ui/core/autostart.cpp
+    src/ui/core/changelog.cpp
     src/ui/core/facts_check.cpp
     src/ui/core/languages.cpp
     src/ui/core/preferences.cpp
     src/ui/parts/language_menu.cpp
     src/ui/settings/languages_section.cpp
     src/ui/main/history_view.cpp
+    src/ui/main/whats_new_dialog.cpp
     src/ui/main/main_window.cpp
     src/ui/common/menu_icons.cpp
     src/ui/setup/model_card.cpp
@@ -145,6 +147,12 @@ paraphrase_set_warnings(paraphrase_ui)
 target_include_directories(paraphrase_ui PUBLIC "${CMAKE_CURRENT_SOURCE_DIR}/src")
 # The language shown next to the word count comes from the same detector the daemon uses.
 target_link_libraries(paraphrase_ui PUBLIC paraphrase_client paraphrase_util paraphrase_history Qt6::Widgets Qt6::Svg)
+# What's new reads the release notes from the changelog built into the app.
+qt_add_resources(paraphrase_ui "changelog"
+    PREFIX "/text"
+    BASE "${PROJECT_SOURCE_DIR}"
+    FILES "${PROJECT_SOURCE_DIR}/CHANGELOG.md"
+)
 qt_add_resources(paraphrase_ui "icons"
     PREFIX "/"
     BASE "${CMAKE_CURRENT_SOURCE_DIR}"

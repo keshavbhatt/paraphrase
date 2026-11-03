@@ -55,12 +55,15 @@ public:
 private:
     [[nodiscard]] bool hasModel();
     void showSetup();
+    /// What's new over the main window, once per version after an update.
+    void maybeShowWhatsNew();
 
     client::DaemonClient& m_client; ///< the app's one connection, for every window
     std::unique_ptr<MainWindow> m_main;
     std::unique_ptr<SetupWindow> m_setup;
     std::unique_ptr<SettingsWindow> m_settings;
     bool m_globalShortcut = false;
+    bool m_whatsNewChecked = false;
     Preferences* m_preferences = nullptr;
     history::Keeper* m_history = nullptr;
     bool m_hasTray = false;
