@@ -8,8 +8,8 @@ result back where the text was, or use its window. No account, no internet once 
 downloaded, and nothing you write leaves the machine.
 
 <p>
-  <a href="https://snapcraft.io/paraphrase"><img height="56" alt="Get it from the Snap Store" src="https://snapcraft.io/static/images/badges/en/snap-store-black.svg"></a>
-  <a href="https://aur.archlinux.org/packages/paraphrase-git"><img height="56" alt="Get it from the AUR" src="screenshots/badge-aur.svg"></a>
+  <a href="https://snapcraft.io/paraphrase"><img src="screenshots/badges/snap-store.png" alt="Get it from the Snap Store" height="56"></a>
+  <a href="https://aur.archlinux.org/packages/paraphrase-git"><img src="screenshots/badges/aur.png" alt="Get it from the AUR" height="56"></a>
 </p>
 
 ## Features
